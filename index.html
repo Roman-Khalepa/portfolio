@@ -4,10 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f2f1ed">
-<meta name="description" content="Roman Khalepa — Multidisciplinary Visual Designer. Graphic design, photography, video, motion and creative experiments.">
+<meta name="description" content="Roman Khalepa — Multidisciplinary Visual Designer. Graphic design, photography, video, motion.">
 <title>Roman Khalepa — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#f2f1ed;--ink:#161616;--muted:#595956;--line:#c8c7c0;--accent:#d4e52b;--dark:#161616;--sans:Arial,Helvetica,sans-serif;--mono:'Courier New',monospace;--gutter:clamp(20px,5vw,84px)}
+:root{--paper:#f2f1ed;--ink:#161616;--muted:#595956;--line:#c8c7c0;--accent:#d4e52b;--dark:#161616;--sans:Inter,Arial,Helvetica,sans-serif;--mono:'IBM Plex Mono','Courier New',monospace;--gutter:clamp(20px,5vw,84px)}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-underline-offset:4px}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #769000;outline-offset:5px}img,video{display:block;width:100%;height:auto}button[hidden],img[hidden],video[hidden],[hidden]{display:none!important}.wrap{max-width:1512px;padding-inline:var(--gutter);margin-inline:auto}.mono{font-family:var(--mono);font-size:.77rem;letter-spacing:.045em;text-transform:uppercase}.skip{position:absolute;left:1rem;top:-100px;z-index:99;background:var(--accent);padding:.6rem 1rem;color:#111}.skip:focus{top:1rem}.header{position:sticky;top:0;z-index:20;background:var(--paper);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:70px}.wordmark{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;letter-spacing:-.05em;text-decoration:none;white-space:nowrap}.mark{width:12px;height:12px;background:var(--accent);border:1px solid #161616;display:inline-block}.navlinks{display:flex;gap:clamp(12px,2.1vw,30px);align-items:center}.navlinks a{font-size:.83rem;font-weight:700;text-decoration:none;white-space:nowrap}.navlinks a:hover{text-decoration:underline}.languages{display:flex;border:1px solid var(--ink);flex-shrink:0}.languages button{background:transparent;border:0;padding:5px 9px;font:700 .78rem var(--mono)}.languages button[aria-pressed=true]{background:var(--ink);color:var(--paper)}.mobile-menu{display:none;background:none;border:1px solid;padding:5px 9px;font:700 .8rem var(--mono)}
 .hero{padding-block:clamp(42px,8vw,116px) clamp(38px,6vw,82px)}.hero-meta{display:flex;justify-content:space-between;gap:15px;border-bottom:1px solid var(--ink);padding-bottom:12px}.hero h1{font-size:clamp(58px,12.6vw,185px);line-height:.83;letter-spacing:-.085em;margin:clamp(28px,5vw,62px) 0 34px;font-weight:900;text-transform:uppercase}.hero h1 span{display:block}.hero-bottom{display:grid;grid-template-columns:7fr 5fr;gap:40px;align-items:end}.role{overflow-wrap:anywhere;text-wrap:balance;font-weight:750;font-size:clamp(24px,3.8vw,52px);line-height:1.03;letter-spacing:-.045em;margin:0;max-width:720px}.intro{max-width:46ch;margin:0 0 21px;color:var(--muted);font-size:clamp(.94rem,1.3vw,1.13rem)}.cta{display:inline-flex;align-items:center;justify-content:space-between;gap:24px;background:var(--accent);border:1px solid var(--ink);font-weight:700;padding:11px 16px;text-decoration:none;color:var(--ink)}.cta:hover{background:#e8f384}.ticker{border-block:1px solid var(--line);padding-block:13px}.ticker .wrap{display:flex;gap:12px 26px;flex-wrap:wrap;justify-content:space-between}.ticker span:not(:last-child)::after{content:' /';color:#777;margin-left:10px}
 .section{padding-block:clamp(52px,7vw,100px)}.section-head{display:grid;grid-template-columns:2fr 1fr;gap:24px;align-items:end;margin-bottom:32px}.section-num{display:block;margin-bottom:9px;color:var(--muted)}.section h2{font-size:clamp(32px,5.2vw,72px);line-height:.98;letter-spacing:-.055em;margin:0;font-weight:800;overflow-wrap:anywhere}.section-intro{margin:0;max-width:43ch;color:var(--muted);font-size:.96rem}.project-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:36px 18px}.project{grid-column:span 6;min-width:0}.project.wide{grid-column:span 8}.project.narrow{grid-column:span 4}.preview{position:relative;display:grid;place-items:center;aspect-ratio:4/3;width:100%;background:#dfded7;color:#272727;overflow:hidden;border:0;padding:0;text-align:left;isolation:isolate}.preview:not(:disabled):hover .preview-arrow{background:var(--accent);color:var(--ink)}.preview:disabled{cursor:default}.preview img,.preview video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:1}.preview.cover img{object-fit:cover}.placeholder{width:100%;height:100%;padding:clamp(16px,3vw,36px);display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-width:0;background:linear-gradient(140deg,#e7e6df,#d5d4cb)}.placeholder-index{font:700 clamp(38px,6vw,86px)/1 var(--sans);letter-spacing:-.09em;color:#9e9d94}.placeholder-title{font-size:clamp(15px,2.2vw,29px);font-weight:800;letter-spacing:-.04em;line-height:1.1;max-width:18ch}.placeholder-label{font:.69rem var(--mono);color:#54544e;letter-spacing:.035em;text-transform:uppercase}.preview-arrow{display:none;position:absolute;z-index:2;bottom:10px;right:10px;background:var(--paper);color:var(--ink);border:1px solid var(--ink);padding:4px 10px;font-size:1.3rem}.preview.has-media .preview-arrow{display:block}.project-caption{padding-top:13px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);gap:4px 10px;border-bottom:1px solid var(--line);padding-bottom:12px}.project-title{min-width:0;overflow-wrap:anywhere;font-size:clamp(18px,2vw,28px);line-height:1.15;letter-spacing:-.035em;margin:0}.project-type{min-width:0;max-width:16ch;overflow-wrap:anywhere;color:var(--muted);font: .71rem/1.4 var(--mono);text-transform:uppercase;text-align:right}.project-desc{grid-column:1/-1;color:var(--muted);margin:3px 0 0;font-size:.88rem;line-height:1.5}.dark{background:var(--dark);color:var(--paper);--muted:#b7b7b0;--line:#454540}.dark+.dark{border-top:1px solid #454540}.dark .preview{background:#2a2a27}.dark .placeholder{background:linear-gradient(140deg,#30302c,#222220);color:var(--paper)}.dark .placeholder-index{color:#77776f}.dark .placeholder-label{color:#c1c1b6}.about{border-top:1px solid var(--line)}.about-body{display:grid;grid-template-columns:5fr 7fr;gap:clamp(25px,6vw,90px);align-items:start}.about h2{margin-bottom:20px}.about-copy{font-size:clamp(18px,2.1vw,28px);letter-spacing:-.025em;line-height:1.45;margin:0 0 26px}.contact-link{display:inline-flex;gap:25px;align-items:center;font-weight:700;text-decoration:none;border-bottom:1px solid var(--ink);padding:5px 0}.contact-link:hover{background:var(--accent)}.footer{border-top:1px solid var(--line);padding-block:25px;display:flex;align-items:center;justify-content:space-between;gap:20px;color:var(--muted)}.footer a{color:var(--ink);font-weight:700}.dialog{width:min(1100px,94vw);max-height:92vh;padding:0;border:1px solid var(--ink);background:var(--paper);color:var(--ink);overflow:auto}.dialog::backdrop{background:#000c}.dialog-top{position:sticky;top:0;background:var(--paper);z-index:3;display:flex;align-items:center;justify-content:space-between;gap:15px;padding:12px 20px;border-bottom:1px solid var(--line)}.dialog-top h2{margin:0;font-size:1.2rem}.close{background:var(--accent);border:1px solid var(--ink);padding:5px 14px;font-size:1.3rem}.dialog-body{padding:20px;display:grid;gap:20px}.dialog-body img{max-height:80vh;object-fit:contain;background:#e2e1db}.dialog-body video{max-height:75vh;background:#111}.dialog-body figure{margin:0}
@@ -18,61 +21,587 @@
 .ticker a{text-decoration:none;display:inline-flex;align-items:center;gap:8px}.ticker a::after{content:'↗';font-size:.85em;color:var(--muted)}.ticker a:hover{text-decoration:underline}.ticker a:focus-visible{outline-offset:3px}.placeholder{justify-content:flex-end;gap:12px}.placeholder-title{max-width:100%}.project-caption{grid-template-columns:minmax(0,1fr) minmax(0,35%)}.project-type{max-width:100%;overflow-wrap:anywhere;word-break:normal}.navlinks{gap:clamp(10px,1.3vw,20px)}.navlinks a{white-space:normal}.external-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.external-card{border:1px solid var(--line);padding:clamp(20px,4vw,48px);display:flex;flex-direction:column;align-items:flex-start}.external-card h3{font-size:clamp(26px,4vw,48px);line-height:1;letter-spacing:-.05em;margin:0 0 15px}.external-card p{color:var(--muted);margin:0 0 22px}.external-link{font-weight:700;text-decoration:none;border-bottom:1px solid currentColor;overflow-wrap:anywhere}.external-link:hover{color:var(--accent);background:var(--ink)}.contact-footer{background:var(--ink);color:var(--paper);--line:#454540;--muted:#b7b7b0}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding-block:clamp(36px,6vw,80px)}.contact-grid h2{font-size:clamp(36px,6vw,78px);line-height:1;letter-spacing:-.05em;margin:0 0 14px}.contact-grid h3{margin:0 0 16px}.social-links{display:flex;flex-wrap:wrap;gap:12px 24px}.contact-footer .footer a{color:var(--paper)}.contact-footer .external-link:hover{color:var(--accent)}
 @media(max-width:1000px){.navlinks{display:none;order:4;flex-basis:100%;padding:0 0 15px;flex-direction:column;align-items:flex-start;gap:12px}.navlinks.open{display:flex}.mobile-menu{display:block;margin-left:auto}.nav{flex-wrap:wrap}.navlinks a{font-size:.9rem}}
 @media(max-width:700px){.project-caption{grid-template-columns:minmax(0,1fr);gap:5px}.project-type{text-align:left;max-width:100%;font-size:.68rem}.project-desc{grid-column:1}.external-grid,.contact-grid{grid-template-columns:1fr;gap:24px}.ticker .wrap{gap:10px 18px}.ticker a{font-size:.7rem}.hero h1{font-size:clamp(35px,14vw,100px)}}
+
+/* Revision 3: media-aware project previews, publications and gallery navigation. */
+.hero h1{letter-spacing:-.055em;line-height:.89;font-size:clamp(54px,12vw,175px)}.role{font-weight:700;letter-spacing:-.035em}.hero h1 span{overflow-wrap:normal}.section h2{letter-spacing:-.045em}.project-title{letter-spacing:-.025em}
+.project-grid{align-items:start}.preview{aspect-ratio:var(--ratio,4/3)}.preview img{object-fit:var(--fit,contain)}.preview.cover img{object-fit:var(--fit,cover)}.preview:disabled{cursor:default}.preview-count{position:absolute;z-index:2;top:10px;left:10px;background:var(--paper);color:var(--ink);border:1px solid var(--ink);padding:4px 8px;font:.7rem/1.3 var(--mono)}.project-actions{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:6px}.project-actions a,.pdf-actions a{font-size:.83rem;font-weight:700;text-decoration:underline;text-underline-offset:3px}.project-actions a:hover,.pdf-actions a:hover{color:inherit;text-decoration-thickness:2px}.placeholder{justify-content:center;align-items:flex-start}.placeholder-title{overflow-wrap:anywhere}.dialog{max-height:92dvh}.dialog-top{flex-wrap:wrap}.dialog-top h2{flex:1;min-width:0;overflow-wrap:anywhere}.dialog-description{margin:0;color:var(--muted);max-width:75ch}.dialog-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;position:sticky;bottom:0;background:var(--paper);padding:10px 20px;border-top:1px solid var(--line);z-index:3}.dialog-nav button{background:var(--paper);border:1px solid var(--ink);padding:7px 12px}.dialog-nav button:hover:not(:disabled){background:var(--accent)}.dialog-nav button:disabled{opacity:.35;cursor:default}.dialog-count{font:.8rem var(--mono);white-space:nowrap}.gallery-stage{min-width:0}.gallery-stage figure{margin:0}.gallery-stage iframe{border:0;width:100%;aspect-ratio:16/9;background:#161616}.pdf-panel{padding:clamp(20px,5vw,50px);border:1px solid var(--line);background:#e8e7e1}.pdf-panel h3{margin:0 0 12px}.pdf-actions{display:flex;gap:15px;flex-wrap:wrap}.empty-state{padding-block:26px;color:var(--muted)}.asset-error{padding:12px;border:1px solid var(--line);color:var(--muted)}.ticker a::after{content:'↘'}
+@media(max-width:700px){.hero h1{font-size:clamp(34px,13.4vw,95px);letter-spacing:-.05em;line-height:.91}.dialog-nav{padding:9px 12px}.preview-count{font-size:.65rem}.project-actions{grid-column:1}.dialog-top{padding:10px 12px}}
+.photo-thumbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:10px;margin:18px 0}.photo-thumbs button{border:1px solid var(--line);padding:0;background:#eee;aspect-ratio:4/3;overflow:hidden}.photo-thumbs img{width:100%;height:100%;object-fit:contain;display:block}.photo-thumbs button[aria-current=true]{outline:3px solid var(--accent)}
+.video-jump{display:block;margin:10px auto 16px;padding:8px 16px;border:1px solid currentColor;background:transparent;color:inherit;font:inherit;cursor:pointer}.video-jump:hover{text-decoration:underline}
+.external-projects{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;margin:0;padding:0}
+@media(min-width:701px){
+  #photo .project-grid[data-count="4"]>.project:is(:first-child,:last-child){grid-column:span 7}
+  #photo .project-grid[data-count="4"]>.project:is(:nth-child(2),:nth-child(3)){grid-column:span 5}
+  #design .project-grid[data-count="9"]>.project:nth-child(7){grid-column:span 3}
+  #design .project-grid[data-count="9"]>.project:nth-child(8){grid-column:span 5}
+  #design .project-grid[data-count="9"]>.project:nth-child(9){grid-column:span 4}
+  #motion .project-grid[data-count="3"]>.project{grid-column:span 4}
+}
+@media(min-width:901px){
+  #photo .project-grid[data-count="4"]>.project:first-child{grid-column:span 8}
+  #photo .project-grid[data-count="4"]>.project:nth-child(2){grid-column:span 4}
+}
 </style>
 </head>
 <body id="top">
 <a class="skip" href="#main" data-fi="Siirry sisältöön" data-en="Skip to content">Skip to content</a>
-<header class="header"><nav class="wrap nav" aria-label="Main navigation"><a class="wordmark" href="#top" aria-label="Roman Khalepa"><span class="mark" aria-hidden="true"></span> RK</a><div class="navlinks" id="navlinks"><a href="#design" data-fi="Suunnittelu" data-en="Design">Design</a><a href="#photo" data-fi="Valokuvaus" data-en="Photography">Photography</a><a href="#motion" data-fi="Video ja animaatio" data-en="Film & motion">Film &amp; motion</a><a href="#art" data-fi="Kokeilut" data-en="Experiments">Experiments</a><a href="#projects" data-fi="Muut projektit" data-en="Other projects">Other projects</a><a href="#about" data-fi="Tietoa minusta" data-en="About">About</a><a href="#contact" data-fi="Yhteystiedot" data-en="Contact">Contact</a></div><button class="mobile-menu" id="menu" aria-controls="navlinks" aria-expanded="false" data-fi="Valikko" data-en="Menu">Menu</button><div class="languages" aria-label="Language"><button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button><button type="button" data-lang="fi" lang="fi" aria-pressed="false">FI</button></div></nav></header>
+<header class="header"><nav class="wrap nav" aria-label="Main navigation"><a class="wordmark" href="#top" aria-label="Roman Khalepa"><span class="mark" aria-hidden="true"></span> RK</a><div class="navlinks" id="navlinks"><a href="#design" data-fi="Suunnittelu" data-en="Design">Design</a><a href="#photo" data-fi="Valokuvaus" data-en="Photography">Photography</a><a href="#motion" data-fi="Video ja animaatio" data-en="Film & motion">Film &amp; motion</a><a href="#projects" data-fi="Muut projektit" data-en="Other projects">Other projects</a><a href="#about" data-fi="Tietoa minusta" data-en="About">About</a><a href="#contact" data-fi="Yhteystiedot" data-en="Contact">Contact</a></div><button class="mobile-menu" id="menu" aria-controls="navlinks" aria-expanded="false" data-fi="Valikko" data-en="Menu">Menu</button><div class="languages" aria-label="Language"><button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button><button type="button" data-lang="fi" lang="fi" aria-pressed="false">FI</button></div></nav></header>
 <main id="main">
 <section class="wrap hero"><div class="hero-meta mono"><span data-fi="Portfolio / 2026" data-en="Portfolio / 2026">Portfolio / 2026</span><span data-fi="Helsinki — Suomi" data-en="Helsinki — Finland">Helsinki — Finland</span></div><h1><span>Roman</span><span>Khalepa</span></h1><div class="hero-bottom"><p class="role" data-fi="Monialainen visuaalinen suunnittelija" data-en="Multidisciplinary Visual Designer">Multidisciplinary Visual Designer</p><div><p class="intro" data-fi="Graafinen suunnittelu, valokuvaus, video ja animaatio. Visuaalista kerrontaa eri medioissa." data-en="Graphic design, photography, video and animation. Visual storytelling across different media.">Graphic design, photography, video and animation. Visual storytelling across different media.</p><a class="cta" href="#about"><span data-fi="Tietoa minusta" data-en="About me">About me</span><span aria-hidden="true">↘</span></a></div></div></section>
-<div class="ticker"><div class="wrap mono"><a href="#design" data-fi="Graafinen suunnittelu" data-en="Graphic design">Graphic design</a><a href="#photo" data-fi="Valokuvaus" data-en="Photography">Photography</a><a href="#motion" data-fi="Video ja animaatio" data-en="Film & motion">Film &amp; motion</a><a href="#art" data-fi="Kokeilut" data-en="Experiments">Experiments</a><a href="#projects" data-fi="Muut projektit" data-en="Other projects">Other projects</a></div></div>
-<div id="sections"></div>
-<section class="section other-projects" id="projects"><div class="wrap"><div class="section-head"><h2 data-fi="Muut projektit" data-en="Other projects">Other projects</h2><p class="section-intro" data-fi="Itsenäisiä media- ja digitaalisia projekteja." data-en="Independent media and digital projects.">Independent media and digital projects.</p></div><div class="external-grid"><article class="external-card"><h3>HERECATS</h3><p data-fi="Itsenäinen digitaalinen mediaprojekti." data-en="An independent digital media project.">An independent digital media project.</p><a class="external-link" href="https://youtu.be/6neXCK9hSGY" target="_blank" rel="noopener noreferrer" data-fi="Katso video ↗" data-en="Watch a video ↗">Watch a video ↗</a></article><article class="external-card"><h3>GitHub</h3><p data-fi="Itsenäisiä ohjelmointi- ja verkkoprojekteja." data-en="Independent coding and web projects.">Independent coding and web projects.</p><a class="external-link" href="https://github.com/Roman-Khalepa?tab=repositories" target="_blank" rel="noopener noreferrer" data-fi="Katso repositoriot ↗" data-en="View repositories ↗">View repositories ↗</a></article></div></div></section>
+<div class="ticker"><div class="wrap mono"><a href="#design" data-fi="Graafinen suunnittelu" data-en="Graphic design">Graphic design</a><a href="#photo" data-fi="Valokuvaus" data-en="Photography">Photography</a><a href="#motion" data-fi="Video ja animaatio" data-en="Film & motion">Film &amp; motion</a><a href="#projects" data-fi="Muut projektit" data-en="Other projects">Other projects</a></div></div>
+<div id="sections" aria-busy="true"></div><noscript><p class="wrap">Enable JavaScript to display the project gallery. / Ota JavaScript käyttöön nähdäksesi projektit.</p></noscript>
+<section class="section other-projects" id="projects"><div class="wrap"><div class="section-head"><h2 data-fi="Muut projektit" data-en="Other projects">Other projects</h2><p class="section-intro" data-fi="Itsenäisiä media- ja digitaalisia projekteja." data-en="Independent media and digital projects.">Independent media and digital projects.</p></div><div class="external-grid"><article class="external-card"><h3>HERECATS</h3><p data-fi="Itsenäinen digitaalinen mediaprojekti." data-en="An independent digital media project.">An independent digital media project.</p><a class="external-link" href="https://www.youtube.com/@Herecats" target="_blank" rel="noopener noreferrer" data-fi="Katso kanava" data-en="View channel">View channel</a></article><article class="external-card"><h3>GitHub</h3>
+<ul class="external-projects" role="list">
+  <li><a class="external-link" href="https://roman-khalepa.github.io/goit-markup-hw-06/" target="_blank" rel="noopener noreferrer">WebStudio</a></li>
+  <li><a class="external-link" href="https://roman-khalepa.github.io/vegetable/" target="_blank" rel="noopener noreferrer">Green Harvest</a></li>
+  <li><a class="external-link" href="https://roman-khalepa.github.io/goit-js-hw-12/" target="_blank" rel="noopener noreferrer">Pixabay Image Search</a></li>
+  <!-- Add the portfolio repository link here when it is available. -->
+</ul></article></div></div></section>
 <section class="section about" id="about"><div class="wrap about-body"><div><h2 data-fi="Tietoa minusta" data-en="About me">About me</h2><p class="mono" data-fi="Helsinki / Suomi" data-en="Helsinki / Finland">Helsinki / Finland</p></div><div><p class="about-copy" data-fi="Olen monialainen visuaalinen suunnittelija. Työskentelen graafisen suunnittelun, valokuvauksen, videon ja animaation parissa. Minua kiinnostavat erityisesti visuaalinen tarinankerronta, sommittelu ja uusien ilmaisutapojen kokeileminen. Opiskelen media-alaa Stadin AO:ssa Helsingissä." data-en="I am a multidisciplinary visual designer working across graphic design, photography, video and animation. I am particularly interested in visual storytelling, composition and exploring new forms of expression. I study media at Stadin AO in Helsinki.">I am a multidisciplinary visual designer working across graphic design, photography, video and animation. I am particularly interested in visual storytelling, composition and exploring new forms of expression. I study media at Stadin AO in Helsinki.</p><a class="contact-link" href="#contact" data-fi="Yhteystiedot ↘" data-en="Contact ↘">Contact ↘</a></div></div></section>
 </main>
 <footer id="contact" class="contact-footer"><div class="wrap"><div class="contact-grid"><div><h2 data-fi="Yhteystiedot" data-en="Contact">Contact</h2><p class="mono" data-fi="Helsinki / Suomi" data-en="Helsinki / Finland">Helsinki / Finland</p><div id="email-link"></div></div><div><h3 data-fi="Verkostot" data-en="Find me online">Find me online</h3><div id="social-links" class="social-links"></div></div></div><div class="footer mono"><span>© 2026 Roman Khalepa</span><a href="#top" data-fi="Takaisin ylös ↑" data-en="Back to top ↑">Back to top ↑</a></div></div></footer>
-<dialog class="dialog" id="gallery"><div class="dialog-top"><h2 id="gallery-title"></h2><button class="close" id="close-gallery" aria-label="Close">×</button></div><div class="dialog-body" id="gallery-body"></div></dialog>
-<noscript><p class="wrap">JavaScript is required to display the project gallery.</p></noscript>
+<dialog class="dialog" id="gallery" aria-labelledby="gallery-title" aria-describedby="gallery-description"><div class="dialog-top"><h2 id="gallery-title"></h2><button class="close" id="close-gallery" aria-label="Close">×</button></div><div class="dialog-body" id="gallery-body"><p class="dialog-description" id="gallery-description"></p><div id="gallery-stage" class="gallery-stage"></div></div><div class="dialog-nav" id="gallery-nav" hidden><button type="button" id="gallery-prev">←</button><span class="dialog-count" id="gallery-count" aria-live="polite"></span><button type="button" id="gallery-next">→</button></div></dialog>
+
 <script>
-/* ADD WORKS HERE. Put image/video files next to index.html in GitHub.
-   First file in each media array is the main preview; additional files appear
-   when a loaded preview is clicked. Use lowercase file names exactly as listed.
-   Missing files show a clear placeholder, not a broken image. Add your own titles,
-   descriptions or projects below. For video use an MP4 file; poster is optional. */
+/* PORTFOLIO V3 — add files under project.folder; root filenames remain a compatibility fallback.
+   Image/video/PDF items: {file:"name.ext", poster:"optional.jpg"}.
+   YouTube item: {youtube:"VIDEO_ID",poster:"optional.jpg"}.
+   preview is independent of the gallery. Public mode hides incomplete projects; ?draft=1 shows placeholders. */
 const sections = [
- {id:'design',fi:'Graafinen suunnittelu',en:'Graphic design',intro:['Julisteita, esitteitä, typografiaa ja julkaisusuunnittelua.','Posters, flyers, typography and editorial design.'],projects:[
-  {title:['Café Roman','Café Roman'],type:['Mainossuunnittelu','Advertising'],desc:['Kaksi erilaista lounasmainosta samalle kuvitteelliselle kahvilalle.','Two visual approaches to a lunch advertisement for the same fictional café.'],media:['cafe-roman-1.jpg','cafe-roman-2.jpg'],size:'wide'},
-  {title:['Helsingin puistot','Helsinki parks'],type:['Julkaisusuunnittelu','Editorial'],desc:['Media-alan näyttötyö.','A media studies competence demonstration.'],media:['helsingin-puistot-1.jpg','helsingin-puistot-2.jpg','helsingin-puistot-3.jpg','helsingin-puistot-4.jpg'],size:'narrow'},
-  {title:['Joulukortti – 40°','Christmas card – 40°'],type:['Korttisuunnittelu','Card design'],desc:['Painettu joulukortti.','Printed Christmas card design.'],media:['joulukortti-1.jpg','joulukortti-2.jpg']},
-  {title:['Khalepa','Khalepa'],type:['Kansisuunnittelu','Cover design'],desc:['Vinyyli- ja DVD-kansien visuaalinen suunnittelu.','Visual design for vinyl and DVD covers.'],media:['khalepa-vinyl.jpg','khalepa-dvd.jpg','khalepa-disc.jpg']},
-  {title:["It’s just an A", "It’s just an A"],type:['Typografia','Typography'],desc:['Typografinen juliste.','A typographic poster.'],media:['its-just-an-a.jpg']},
-  {title:['Pienet graafiset työt','Selected small works'],type:['Graafinen suunnittelu','Graphic design'],desc:['Käyntikortti, tarroja ja muita pieniä graafisia töitä.','Business card, stickers and other small graphic works.'],media:['business-card.jpg','stickers.jpg','small-works.jpg']}
- ]},
- {id:'photo',fi:'Valokuvaus',en:'Photography',intro:['Valokuvia ympäristöstä, luonnosta ja arjen yksityiskohdista.','Photographs of the environment, nature and everyday details.'],dark:true,projects:[
-  {title:['Postipuisto','Postipuisto'],type:['Kuvasarja','Photo series'],desc:['Valokuvia Postipuistosta.','Photographs from Postipuisto.'],media:['postipuisto-1.jpg','postipuisto-2.jpg','postipuisto-3.jpg','postipuisto-4.jpg'],size:'wide',cover:true},
-  {title:['Syksy Käpylässä','Autumn in Käpylä'],type:['Kuvasarja','Photo series'],desc:['Syksyinen valokuvaussarja.','An autumn photography series.'],media:['syksy-1.jpg','syksy-2.jpg','syksy-3.jpg','syksy-4.jpg'],size:'narrow',cover:true},
-  {title:['Nature as Designer','Nature as Designer'],type:['Valokuvajulkaisu','Photo zine'],desc:['Luontoaiheinen valokuvajulkaisu.','A nature-themed photographic publication.'],media:['nature-1.jpg','nature-2.jpg','nature-3.jpg']},
-  {title:['Valokuvapostikortit','Photo postcards'],type:['Valokuvaus / painotuote','Photography / print'],desc:['Valokuvista suunniteltuja postikortteja.','Postcards designed from photographs.'],media:['postcard-1.jpg','postcard-2.jpg','postcard-3.jpg']}
- ]},
- {id:'motion',fi:'Video ja animaatio',en:'Film & motion',intro:['Videokuvausta, leikkausta ja liikkuvaa kuvaa.','Filming, editing and moving images.'],dark:true,projects:[
-  {title:['Joulukortti – 6–7','Christmas card – 6–7'],type:['Animaatio','Animation'],desc:['Animoitu joulukortti.','An animated Christmas card.'],media:['joulukortti-animation.gif'],size:'wide'},
-  {title:['Halloween-kortti','Halloween card'],type:['Animaatio','Animation'],desc:['Animoitu Halloween-kortti.','An animated Halloween card.'],media:['halloween.gif'],size:'narrow'},
-  {title:['Himo','Himo'],type:['Stop motion','Stop motion'],desc:['Muovailuvaha-animaatio.','A clay animation.'],media:['himo.mp4']},
-  {title:['Videotyöt','Video work'],type:['Kuvaus ja leikkaus','Filming & editing'],desc:['Valikoituja videoharjoituksia.','Selected video exercises.'],media:['video-1.mp4','video-2.mp4']}
- ]},
- {id:'art',fi:'Kokeilut',en:'Experiments',intro:['Maalausta, muotoilua ja materiaalikokeiluja.','Painting, sculpture and material experiments.'],projects:[
-  {title:['Akryylimaalaus','Acrylic painting'],type:['Maalaus','Painting'],desc:['Omaan valokuvaan pohjautuva akryylimaalaus.','An acrylic painting based on my own photograph.'],media:['painting.jpg']},
-  {title:['Karhu','Bear'],type:['Keramiikka','Ceramics'],desc:['Keraaminen karhuveistos.','A ceramic bear sculpture.'],media:['bear-1.jpg','bear-2.jpg','bear-3.jpg']}
- ]}
+  {
+    "id": "photo",
+    "fi": "Valokuvaus",
+    "en": "Photography",
+    "intro": [
+      "Valokuvia ympäristöstä, luonnosta ja arjen yksityiskohdista.",
+      "Photographs of the environment, nature and everyday details."
+    ],
+    "dark": true,
+    "projects": [
+      {
+        "title": [
+          "Tuomaan Markkinat",
+          "Tuomaan Markkinat – Helsinki Christmas Market"
+        ],
+        "type": [
+          "Näyttö / valokuvaus ja video",
+          "Client project / photography & video"
+        ],
+        "desc": [
+          "Stadin AO:n asiakasprojekti ja näyttötyö. Kymmenen valokuvaa ja pystysuuntainen tapahtumavideo Tuomaan Markkinoilta. Kuvissa painottuvat ihmiset, kohtaamiset ja joulutorin tunnelma.",
+          "A Stadin AO client project and competence demonstration. Ten photographs and a vertical event video from Helsinki Christmas Market, focusing on people, encounters and the atmosphere."
+        ],
+        "media": [
+          {
+            "file": "002.jpg"
+          },
+          {
+            "file": "004.jpg"
+          },
+          {
+            "file": "006.jpg"
+          },
+          {
+            "file": "007.jpg"
+          },
+          {
+            "file": "008.jpg"
+          },
+          {
+            "file": "011.jpg"
+          },
+          {
+            "file": "014.jpg"
+          },
+          {
+            "file": "015.jpg"
+          },
+          {
+            "file": "016.jpg"
+          },
+          {
+            "file": "020.jpg"
+          },
+          {
+            "youtube": "KgNYrHePH2g",
+            "vertical": true
+          }
+        ],
+        "folder": "assets/photography/tuomaan-markkinat/",
+        "ratio": "3/2",
+        "fit": "contain",
+        "size": "wide",
+        "photoGrid": true
+      },
+      {
+        "title": [
+          "Luonto muotoilijana",
+          "Nature as Designer"
+        ],
+        "type": [
+          "Valokuvajulkaisu",
+          "Photo zine"
+        ],
+        "desc": [
+          "Mustavalkoinen kahdeksansivuinen valokuvajulkaisu luonnon muodoista, rytmistä ja kontrastista.",
+          "An eight-page black-and-white photo zine exploring form, rhythm and contrast in nature. Photography and editorial layout."
+        ],
+        "media": [
+          {
+            "file": "nature-cover.jpg"
+          },
+          {
+            "file": "nature-spread.jpg"
+          },
+          {
+            "file": "luonto-muotoilijana-portfolio.pdf"
+          }
+        ],
+        "folder": "assets/photography/nature-as-designer/",
+        "ratio": "1/1",
+        "fit": "contain",
+        "preview": "nature-cover.jpg"
+      },
+      {
+        "title": [
+          "Syksy Käpylässä",
+          "Autumn in Käpylä"
+        ],
+        "type": [
+          "Valokuvaus",
+          "Photography"
+        ],
+        "desc": [
+          "Syksyinen kuvasarja Käpylän kaupunkiympäristöstä, kuvattu puhelimella.",
+          "An autumn photo series of the urban environment in Käpylä, photographed with a phone."
+        ],
+        "media": [
+          {
+            "file": "010.jpg"
+          },
+          {
+            "file": "048.jpg"
+          },
+          {
+            "file": "058.jpg"
+          },
+          {
+            "file": "083.jpg"
+          },
+          {
+            "file": "092.jpg"
+          },
+          {
+            "file": "094.jpg"
+          },
+          {
+            "file": "126.jpg"
+          },
+          {
+            "file": "151.jpg"
+          },
+          {
+            "file": "178.jpg"
+          },
+          {
+            "file": "224.jpg"
+          }
+        ],
+        "folder": "assets/photography/autumn-kapyla/",
+        "ratio": "3/4",
+        "fit": "contain"
+      },
+      {
+        "title": [
+          "Stadin AO:n arki",
+          "Everyday life at Stadin AO"
+        ],
+        "type": [
+          "Somevalokuvaus",
+          "Social media photography"
+        ],
+        "desc": [
+          "Viiden kuvan sarja opiskelijoiden yhteisöllisestä arjesta ja vapaa-ajasta. Suunniteltu sosiaalisen median käyttöön.",
+          "A five-image series of student community life and leisure, designed for social media."
+        ],
+        "media": [
+          {
+            "file": "IMG_8768.jpg"
+          },
+          {
+            "file": "IMG_8795.jpg"
+          },
+          {
+            "file": "IMG_8796.jpg"
+          },
+          {
+            "file": "IMG_8778.jpg"
+          },
+          {
+            "file": "IMG_8788.jpg"
+          }
+        ],
+        "folder": "assets/photography/stadin-arki/",
+        "ratio": "1/1",
+        "fit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "design",
+    "fi": "Graafinen suunnittelu",
+    "en": "Graphic design",
+    "intro": [
+      "Julisteita, esitteitä, typografiaa ja julkaisusuunnittelua.",
+      "Posters, flyers, typography and editorial design."
+    ],
+    "projects": [
+      {
+        "title": [
+          "Joulukortti – 40 %",
+          "Christmas card – 40%"
+        ],
+        "type": [
+          "Korttisuunnittelu",
+          "Card design"
+        ],
+        "desc": [
+          "Pelkistetty joulukortti, jossa typografia, geometrinen kuusimuoto ja rajattu väripaletti muodostavat kokonaisuuden.",
+          "A minimalist Christmas card combining typography, a geometric tree and a limited colour palette."
+        ],
+        "media": [
+          {
+            "file": "joulukortti-40.jpg"
+          }
+        ],
+        "folder": "assets/graphic-design/christmas-card/",
+        "ratio": "3/4",
+        "fit": "contain"
+      },
+      {
+        "title": [
+          "It’s just an A. Or is it?",
+          "It’s just an A. Or is it?"
+        ],
+        "type": [
+          "Typografia",
+          "Typography"
+        ],
+        "desc": [
+          "A4-juliste esittelee ITC Avant Garde Gothic -kirjasinperhettä A-kirjaimen ja eri leikkausten avulla.",
+          "An A4 poster presenting ITC Avant Garde Gothic through the letter A and different font weights."
+        ],
+        "media": [
+          {
+            "file": "its-just-an-a.jpg"
+          }
+        ],
+        "folder": "assets/graphic-design/its-just-an-a/",
+        "ratio": "3/4",
+        "fit": "contain"
+      },
+      {
+        "title": [
+          "Ahneus / Greed",
+          "Greed / Жадоба"
+        ],
+        "type": [
+          "Julistesuunnittelu",
+          "Poster design"
+        ],
+        "desc": [
+          "Satiirinen juliste, jossa hyödynnetään tarjousmainonnan visuaalista kieltä ja kaksi yhden hinnalla -tarjousta.",
+          "A satirical poster using the visual language of retail promotions and a two-for-one offer."
+        ],
+        "media": [
+          {
+            "file": "greed.jpg"
+          }
+        ],
+        "folder": "assets/graphic-design/greed/",
+        "ratio": "3/4",
+        "fit": "contain"
+      },
+      {
+        "title": [
+          "Joulukortti – 6–7",
+          "Christmas card – 6–7"
+        ],
+        "type": [
+          "Kuvitus ja animaatio",
+          "Illustration & animation"
+        ],
+        "desc": [
+          "Kuvitettu joulukortti, jossa numerot 6 ja 7 ovat hahmoja. Projektista on myös animoitu versio.",
+          "An illustrated Christmas card featuring the numbers 6 and 7 as characters, with an animated version."
+        ],
+        "media": [
+          {
+            "file": "card.jpg"
+          },
+          {
+            "file": "animation.gif"
+          }
+        ],
+        "folder": "assets/graphic-design/christmas-67/",
+        "ratio": "3/4",
+        "fit": "contain"
+      },
+      {
+        "title": [
+          "Halloween-kortti",
+          "Halloween card"
+        ],
+        "type": [
+          "Korttisuunnittelu ja animaatio",
+          "Card design & animation"
+        ],
+        "desc": [
+          "Halloween-aiheinen kortti, jossa yhdistyvät kuvankäsittely, typografia ja synkkä värimaailma. Kortista on myös silmukkana toistuva GIF-animaatio.",
+          "A Halloween card combining image editing, typography and a dark palette, with a looping GIF animation."
+        ],
+        "media": [
+          {
+            "file": "card.jpg"
+          },
+          {
+            "file": "animation.gif"
+          }
+        ],
+        "folder": "assets/graphic-design/halloween/",
+        "ratio": "3/4",
+        "fit": "contain"
+      },
+      {
+        "title": [
+          "Café Roman",
+          "Café Roman"
+        ],
+        "type": [
+          "Mainossuunnittelu",
+          "Advertising"
+        ],
+        "desc": [
+          "Logo ja kaksi lounasmainosta annetun tekstisisällön pohjalta. Toinen toteutettiin InDesignilla, toinen Illustratorilla.",
+          "A logo and two lunch advertisements based on supplied copy, produced in InDesign and Illustrator."
+        ],
+        "media": [
+          {
+            "file": "cafe-roman-1.jpg"
+          },
+          {
+            "file": "cafe-roman-2.jpg"
+          }
+        ],
+        "folder": "assets/graphic-design/cafe-roman/",
+        "ratio": "3/4",
+        "fit": "contain"
+      },
+      {
+        "title": [
+          "Media-alan työvaiheet",
+          "Media production stages"
+        ],
+        "type": [
+          "Julkaisusuunnittelu ja ryhmätyö",
+          "Editorial design & teamwork"
+        ],
+        "desc": [
+          "Kahdeksansivuinen opiskelijoiden yhteinen esite. Oma työni: kansisuunnittelu sekä painotuotteen tulostusta käsittelevän sivun taitto ja teksti. Sivun valokuvat ja informaatio: Ville Kujanpää.",
+          "An eight-page collaborative student brochure. My contribution: cover design, layout and text for the page on print production. Page photographs and information: Ville Kujanpää."
+        ],
+        "media": [
+          {
+            "file": "cover-2.jpg"
+          },
+          {
+            "file": "cover-1.jpg"
+          },
+          {
+            "file": "page.jpg"
+          }
+        ],
+        "folder": "assets/graphic-design/team-brochure/",
+        "ratio": "3/4",
+        "fit": "contain"
+      },
+      {
+        "title": [
+          "Postipuiston kuvat",
+          "Postipuisto"
+        ],
+        "type": [
+          "Valokuvaus ja taitto",
+          "Photography & layout"
+        ],
+        "desc": [
+          "Kuvakooste Helsingin Postipuistosta. Valokuvaus, kuvavalinnat ja taitto.",
+          "A photographic layout of Helsinki’s Postipuisto district. Photography, image selection and layout."
+        ],
+        "media": [
+          {
+            "file": "poster.jpg"
+          },
+          {
+            "file": "IMG_0300.JPG"
+          },
+          {
+            "file": "IMG_0344.JPG"
+          },
+          {
+            "file": "IMG_0356.JPG"
+          },
+          {
+            "file": "IMG_0325.JPG"
+          },
+          {
+            "file": "IMG_0340.JPG"
+          },
+          {
+            "file": "IMG_0362.JPG"
+          }
+        ],
+        "folder": "assets/graphic-design/postipuisto/",
+        "ratio": "4/3",
+        "fit": "contain",
+        "size": "wide"
+      },
+      {
+        "title": [
+          "Pienet graafiset työt",
+          "Selected small works"
+        ],
+        "type": [
+          "Painotuotteet",
+          "Print design"
+        ],
+        "desc": [
+          "Yksipuolinen käyntikortti, tarrojen suunnittelu ja leikkuulinjat.",
+          "A single-sided business card, sticker designs and die-cut paths."
+        ],
+        "media": [
+          {
+            "file": "business-card.jpg"
+          },
+          {
+            "file": "stickers.jpg"
+          },
+          {
+            "file": "sticker-cutlines.jpg"
+          }
+        ],
+        "folder": "assets/graphic-design/selected-works/",
+        "ratio": "4/3",
+        "fit": "contain"
+      }
+    ]
+  },
+  {
+    "id": "motion",
+    "fi": "Video ja animaatio",
+    "en": "Film & motion",
+    "intro": [
+      "Videokuvausta, leikkausta ja liikkuvaa kuvaa.",
+      "Filming, editing and moving images."
+    ],
+    "dark": true,
+    "projects": [
+      {
+        "title": [
+          "Hampurilaisravintola",
+          "Burger restaurant"
+        ],
+        "type": [
+          "Video / editointi",
+          "Video / editing"
+        ],
+        "desc": [
+          "Premiere Pro -editointiharjoitus valmiiksi kuvatusta materiaalista. Tehtävänä oli suunnitella ravintolan ilme ja leikata mainosvideo.",
+          "A Premiere Pro editing exercise using supplied footage, with a restaurant identity and commercial video as the assignment."
+        ],
+        "media": [
+          {
+            "youtube": "WXx6X8iX2pA",
+            "poster": "poster.jpg"
+          }
+        ],
+        "folder": "assets/film-motion/hampurilaisravintola/",
+        "ratio": "16/9",
+        "fit": "contain"
+      },
+      {
+        "title": [
+          "Koripallotarina",
+          "Basketball story"
+        ],
+        "type": [
+          "Video / editointi",
+          "Video / editing"
+        ],
+        "desc": [
+          "Lyhyt koripalloaiheinen videoharjoitus, jossa harjoiteltiin kuvallista kerrontaa ja leikkausta.",
+          "A short basketball-themed video exercise exploring visual storytelling and editing."
+        ],
+        "media": [
+          {
+            "youtube": "AP4BJqr0sXk",
+            "poster": "poster.jpg"
+          }
+        ],
+        "folder": "assets/film-motion/koripallo/",
+        "ratio": "16/9",
+        "fit": "contain"
+      },
+      {
+        "title": [
+          "Minun päiväni",
+          "My day"
+        ],
+        "type": [
+          "Video / editointi",
+          "Video / editing"
+        ],
+        "desc": [
+          "Videoharjoitus omasta päivästä. Kuvaus, kuvakokojen vaihtelu ja leikkaus.",
+          "A day-in-the-life video exercise focused on filming, shot variety and editing."
+        ],
+        "media": [
+          {
+            "youtube": "7Y79bkZSY3A",
+            "poster": "poster.jpg"
+          }
+        ],
+        "folder": "assets/film-motion/minun-paiva/",
+        "ratio": "16/9",
+        "fit": "contain"
+      }
+    ]
+  }
 ];
-// Add your exact profile URLs below. Empty entries are not displayed.
-const contact={email:'romkokhalepa@gmail.com',linkedin:'',facebook:'',pinterest:'',flickr:'',github:'https://github.com/Roman-Khalepa'};
-let language='en';try{const saved=localStorage.getItem('portfolio-language-v2');if(saved==='fi'||saved==='en')language=saved;}catch(e){};let lastFocus=null;const gallery=document.getElementById('gallery');const langText=(values)=>values[language==='en'?1:0];const isVideo=(name)=>/\.(mp4|webm|ogg)$/i.test(name);const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n;};
-function makeMedia(src,title,preview=false){let m;if(isVideo(src)){m=el('video');m.preload='metadata';m.muted=preview;m.playsInline=true;m.controls=!preview;if(preview)m.setAttribute('aria-hidden','true');}else{m=el('img');m.alt=title;m.loading='eager';m.decoding='async';}return m;}
-function showGallery(project,focus){lastFocus=focus;document.getElementById('gallery-title').textContent=langText(project.title);const body=document.getElementById('gallery-body');body.replaceChildren();project.media.forEach(src=>{const fig=el('figure');const media=makeMedia(src,langText(project.title));media.addEventListener('error',()=>fig.remove(),{once:true});fig.append(media);body.append(fig);media.src=src;});gallery.showModal();document.getElementById('close-gallery').focus();}
+const contact={email:'romkokhalepa@gmail.com',linkedin:'https://www.linkedin.com/in/khaleparoman',facebook:'https://www.facebook.com/romkokhalepa',pinterest:'https://pin.it/4XNqW08Zd',flickr:'https://www.flickr.com/photos/205059784@N06/',github:'https://github.com/Roman-Khalepa/'};
 function renderContacts(){const email=document.getElementById('email-link');email.replaceChildren();if(contact.email){const a=el('a','external-link',contact.email);a.href='mailto:'+contact.email;email.append(a);}const list=document.getElementById('social-links');list.replaceChildren();for(const [key,label] of [['linkedin','LinkedIn'],['facebook','Facebook'],['pinterest','Pinterest'],['flickr','Flickr'],['github','GitHub']]){if(!contact[key])continue;const a=el('a','external-link',label+' ↗');a.href=contact[key];a.target='_blank';a.rel='noopener noreferrer';list.append(a);}}
-function render(){renderContacts();document.querySelectorAll('[data-fi][data-en]').forEach(n=>n.textContent=n.dataset[language]);document.documentElement.lang=language;document.querySelector('.languages').setAttribute('aria-label',language==='fi'?'Kieli':'Language');document.title=language==='fi'?'Roman Khalepa — Portfolio':'Roman Khalepa — Portfolio';document.querySelectorAll('[data-lang]').forEach(n=>n.setAttribute('aria-pressed',String(n.dataset.lang===language)));document.querySelector('nav').setAttribute('aria-label',language==='fi'?'Päävalikko':'Main navigation');document.getElementById('close-gallery').setAttribute('aria-label',language==='fi'?'Sulje':'Close');const root=document.getElementById('sections');root.replaceChildren();sections.forEach(s=>{const section=el('section','section'+(s.dark?' dark':''));section.id=s.id;const wrap=el('div','wrap');const head=el('div','section-head');const heading=el('div');heading.append(el('h2','',s[language]));head.append(heading,el('p','section-intro',langText(s.intro)));const grid=el('div','project-grid');s.projects.forEach((p,i)=>{const article=el('article','project'+(p.size?' '+p.size:''));const title=langText(p.title);const preview=el('button','preview'+(p.cover?' cover':''));preview.type='button';preview.disabled=true;preview.setAttribute('aria-label',(language==='fi'?'Avaa projekti: ':'Open project: ')+title);const ph=el('div','placeholder');ph.append(el('span','placeholder-title',title),el('span','placeholder-label',language==='fi'?'Kuva tulossa':'Media coming soon'));preview.append(ph);const arrow=el('span','preview-arrow','↗');arrow.setAttribute('aria-hidden','true');preview.append(arrow);if(p.media.length){const src=p.media[0];const media=makeMedia(src,title,true);media.hidden=true;const ready=()=>{media.hidden=false;ph.hidden=true;preview.classList.add('has-media');preview.disabled=false;};media.addEventListener(isVideo(src)?'loadedmetadata':'load',ready,{once:true});media.addEventListener('error',()=>media.remove(),{once:true});preview.append(media);media.src=src;preview.addEventListener('click',()=>showGallery(p,preview));}const cap=el('div','project-caption');cap.append(el('h3','project-title',title),el('span','project-type',langText(p.type)),el('p','project-desc',langText(p.desc)));article.append(preview,cap);grid.append(article);});wrap.append(head,grid);section.append(wrap);root.append(section);});}
-document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{language=b.dataset.lang;try{localStorage.setItem('portfolio-language-v2',language);}catch(e){}render();}));const menu=document.getElementById('menu'),navlinks=document.getElementById('navlinks');menu.addEventListener('click',()=>{const open=navlinks.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navlinks.classList.remove('open');menu.setAttribute('aria-expanded','false');}));document.getElementById('close-gallery').addEventListener('click',()=>gallery.close());gallery.addEventListener('click',e=>{if(e.target===gallery){const r=gallery.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)gallery.close();}});gallery.addEventListener('close',()=>{document.getElementById('gallery-body').replaceChildren();lastFocus?.focus();});render();
+
+const draft=new URLSearchParams(location.search).get('draft')==='1';
+let language='fi';try{const saved=localStorage.getItem('portfolio-language-v2');if(saved==='fi'||saved==='en')language=saved;}catch(e){}
+const gallery=document.getElementById('gallery'),root=document.getElementById('sections');
+const langText=v=>v[language==='en'?1:0];const tr=(fi,en)=>language==='fi'?fi:en;
+const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n;};
+const isVideo=n=>/\.(mp4|webm|ogg)$/i.test(n||'');const isPDF=n=>/\.pdf$/i.test(n||'');
+const validYoutube=id=>/^[\w-]{11}$/.test(id||'');
+let activeProject=null,activeIndex=0,lastFocus=null,ready=false;
+const assetManifest = new Set(["assets/film-motion/hampurilaisravintola/poster.jpg", "assets/film-motion/koripallo/poster.jpg", "assets/film-motion/minun-paiva/poster.jpg", "assets/graphic-design/cafe-roman/cafe-roman-1.jpg", "assets/graphic-design/cafe-roman/cafe-roman-2.jpg", "assets/graphic-design/christmas-67/animation.gif", "assets/graphic-design/christmas-67/card.jpg", "assets/graphic-design/christmas-card/joulukortti-40.jpg", "assets/graphic-design/greed/greed.jpg", "assets/graphic-design/halloween/animation.gif", "assets/graphic-design/halloween/card.jpg", "assets/graphic-design/its-just-an-a/its-just-an-a.jpg", "assets/graphic-design/postipuisto/IMG_0300.JPG", "assets/graphic-design/postipuisto/IMG_0325.JPG", "assets/graphic-design/postipuisto/IMG_0340.JPG", "assets/graphic-design/postipuisto/IMG_0344.JPG", "assets/graphic-design/postipuisto/IMG_0356.JPG", "assets/graphic-design/postipuisto/IMG_0362.JPG", "assets/graphic-design/postipuisto/poster.jpg", "assets/graphic-design/selected-works/business-card.jpg", "assets/graphic-design/selected-works/sticker-cutlines.jpg", "assets/graphic-design/selected-works/stickers.jpg", "assets/graphic-design/team-brochure/cover-1.jpg", "assets/graphic-design/team-brochure/cover-2.jpg", "assets/graphic-design/team-brochure/page.jpg", "assets/photography/autumn-kapyla/010.jpg", "assets/photography/autumn-kapyla/048.jpg", "assets/photography/autumn-kapyla/058.jpg", "assets/photography/autumn-kapyla/083.jpg", "assets/photography/autumn-kapyla/092.jpg", "assets/photography/autumn-kapyla/094.jpg", "assets/photography/autumn-kapyla/126.jpg", "assets/photography/autumn-kapyla/151.jpg", "assets/photography/autumn-kapyla/178.jpg", "assets/photography/autumn-kapyla/224.jpg", "assets/photography/nature-as-designer/luonto-muotoilijana-portfolio.pdf", "assets/photography/nature-as-designer/nature-cover.jpg", "assets/photography/nature-as-designer/nature-spread.jpg", "assets/photography/stadin-arki/IMG_8768.jpg", "assets/photography/stadin-arki/IMG_8778.jpg", "assets/photography/stadin-arki/IMG_8788.jpg", "assets/photography/stadin-arki/IMG_8795.jpg", "assets/photography/stadin-arki/IMG_8796.jpg", "assets/photography/tuomaan-markkinat/002.jpg", "assets/photography/tuomaan-markkinat/004.jpg", "assets/photography/tuomaan-markkinat/006.jpg", "assets/photography/tuomaan-markkinat/007.jpg", "assets/photography/tuomaan-markkinat/008.jpg", "assets/photography/tuomaan-markkinat/011.jpg", "assets/photography/tuomaan-markkinat/014.jpg", "assets/photography/tuomaan-markkinat/015.jpg", "assets/photography/tuomaan-markkinat/016.jpg", "assets/photography/tuomaan-markkinat/020.jpg"]);
+async function exists(path){return assetManifest.has(path);}
+async function locate(p,name){if(!name)return null;const full=p.folder+name;if(await exists(full))return full;if(await exists(name))return name;return null;}
+async function resolveProject(p){const [cover,items]=await Promise.all([locate(p,p.preview),Promise.all(p.media.map(async item=>{if(validYoutube(item.youtube)){return {...item,kind:'youtube',posterPath:await locate(p,item.poster)};}const path=await locate(p,item.file);if(!path)return null;const kind=isPDF(item.file)?'pdf':isVideo(item.file)?'video':'image';return {...item,path,kind,posterPath:kind==='video'?await locate(p,item.poster):null};}))]);p.coverPath=cover;p.available=items.filter(Boolean);}
+function mediaImage(path,title,lazy=true){const img=el('img');img.alt=title;img.loading=lazy?'lazy':'eager';img.decoding='async';img.src=path;return img;}
+function pdfActions(path){const box=el('div','pdf-actions');const view=el('a','',tr('Avaa PDF ↗','View PDF ↗'));view.href=path;view.target='_blank';view.rel='noopener noreferrer';const dl=el('a','',tr('Lataa PDF ↓','Download PDF ↓'));dl.href=path;dl.download='';box.append(view,dl);return box;}
+function galleryItem(){if(!activeProject)return;const items=activeProject.available,stage=document.getElementById('gallery-stage'),item=items[activeIndex];stage.replaceChildren();if(!item)return;const title=langText(activeProject.title);const fig=el('figure');if(item.kind==='image'){const img=mediaImage(item.path,title,false);fig.append(img);img.addEventListener('error',()=>fig.replaceChildren(el('p','asset-error',tr('Kuvaa ei voitu ladata.','Unable to load image.'))));}else if(item.kind==='video'){const v=el('video');v.controls=true;v.playsInline=true;v.preload='metadata';if(item.posterPath)v.poster=item.posterPath;v.src=item.path;fig.append(v);v.addEventListener('error',()=>{const a=el('a','',tr('Avaa video','Open video'));a.href=item.path;fig.replaceChildren(a);});}else if(item.kind==='youtube'){const iframe=el('iframe');iframe.title=title;if(item.vertical){iframe.style.aspectRatio='9 / 16';iframe.style.width='min(100%, 360px)';iframe.style.height='auto';}iframe.src='https://www.youtube-nocookie.com/embed/'+item.youtube;iframe.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';iframe.allowFullscreen=true;iframe.referrerPolicy='strict-origin-when-cross-origin';fig.append(iframe);const a=el('a','',tr('Katso YouTubessa ↗','Watch on YouTube ↗'));a.href='https://www.youtube.com/watch?v='+item.youtube;a.target='_blank';a.rel='noopener noreferrer';fig.append(a);}else if(item.kind==='pdf'){const panel=el('div','pdf-panel');panel.append(el('h3','',tr('Koko julkaisu','Full publication')),pdfActions(item.path));fig.append(panel);}stage.append(fig);if(activeProject.photoGrid){const thumbs=el('div','photo-thumbs');items.forEach((x,i)=>{if(x.kind!=='image')return;const b=el('button');b.type='button';b.setAttribute('aria-label',tr('Kuva ','Photo ')+(i+1));b.setAttribute('aria-current',String(i===activeIndex));b.append(mediaImage(x.path,title));b.addEventListener('click',()=>{activeIndex=i;galleryItem();});thumbs.append(b);});stage.append(thumbs);const vi=items.findIndex(x=>x.kind==='youtube');if(vi>=0){const vb=el('button','video-jump',tr('Katso tapahtumavideo ▶','Watch event video ▶'));vb.type='button';vb.addEventListener('click',()=>{activeIndex=vi;galleryItem();});stage.append(vb);}}document.getElementById('gallery-count').textContent=(activeIndex+1)+' / '+items.length;document.getElementById('gallery-prev').disabled=activeIndex===0;document.getElementById('gallery-next').disabled=activeIndex===items.length-1;document.getElementById('gallery-nav').hidden=items.length<2;}
+function showGallery(project,focus){if(!project.available.length)return;activeProject=project;activeIndex=0;lastFocus=focus;document.getElementById('gallery-title').textContent=langText(project.title);document.getElementById('gallery-description').textContent=langText(project.desc);galleryItem();gallery.showModal();document.getElementById('close-gallery').focus();}
+function step(delta){if(activeProject&&activeIndex+delta>=0&&activeIndex+delta<activeProject.available.length){activeIndex+=delta;galleryItem();}}
+function render(){renderContacts();document.querySelectorAll('[data-fi][data-en]').forEach(n=>n.textContent=n.dataset[language]);document.documentElement.lang=language;document.querySelector('.languages').setAttribute('aria-label',tr('Kieli','Language'));document.querySelectorAll('[data-lang]').forEach(n=>n.setAttribute('aria-pressed',String(n.dataset.lang===language)));document.querySelector('nav').setAttribute('aria-label',tr('Päävalikko','Main navigation'));document.getElementById('close-gallery').setAttribute('aria-label',tr('Sulje','Close'));document.getElementById('gallery-prev').setAttribute('aria-label',tr('Edellinen','Previous'));document.getElementById('gallery-next').setAttribute('aria-label',tr('Seuraava','Next'));root.replaceChildren();
+sections.forEach(s=>{const projects=s.projects.filter(p=>draft||(p.available||[]).length);const visible=projects.length>0;document.querySelectorAll('.navlinks a[href="#'+s.id+'"],.ticker a[href="#'+s.id+'"]').forEach(a=>a.hidden=!visible);if(!visible)return;const section=el('section','section'+(s.dark?' dark':''));section.id=s.id;const wrap=el('div','wrap'),head=el('div','section-head');head.append(el('h2','',s[language]),el('p','section-intro',langText(s.intro)));const grid=el('div','project-grid');grid.dataset.count=projects.length;projects.forEach(p=>{const available=p.available||[],first=available[0],title=langText(p.title),size=(!p.coverPath&&p.fallbackSize)||p.size;const article=el('article','project'+(size?' '+size:''));const preview=el('button','preview');preview.type='button';preview.disabled=!available.length;preview.style.setProperty('--ratio',(!p.coverPath&&p.fallbackRatio)||p.ratio||'4/3');preview.style.setProperty('--fit',p.fit||'contain');preview.setAttribute('aria-label',tr('Avaa projekti: ','Open project: ')+title);const ph=el('div','placeholder');ph.append(el('span','placeholder-title',title),el('span','placeholder-label',!first?tr('Kuva tulossa','Media coming soon'):first.kind==='pdf'?'PDF':first.kind==='video'||first.kind==='youtube'?tr('Toista video','Play video'):tr('Avaa projekti','Open project')));preview.append(ph);const cover=p.coverPath||(first?.kind==='image'?first.path:first?.posterPath);if(cover){const img=mediaImage(cover,title);preview.append(img);img.addEventListener('error',()=>img.remove(),{once:true});}if(available.length){preview.classList.add('has-media');const arrow=el('span','preview-arrow',first.kind==='video'||first.kind==='youtube'?'▶':'↗');arrow.setAttribute('aria-hidden','true');preview.append(arrow);if(available.length>1){const badge=el('span','preview-count',tr('Aineistot: ','Items: ')+available.length);preview.append(badge);}preview.addEventListener('click',()=>showGallery(p,preview));}const cap=el('div','project-caption');cap.append(el('h3','project-title',title),el('span','project-type',langText(p.type)),el('p','project-desc',langText(p.desc)));const pdfs=available.filter(x=>x.kind==='pdf');if(pdfs.length){const actions=el('div','project-actions');pdfs.forEach(x=>actions.append(pdfActions(x.path)));cap.append(actions);}const yt=available.find(x=>x.kind==='youtube');if(yt){const actions=el('div','project-actions');const a=el('a','',tr('Katso YouTubessa ↗','Watch on YouTube ↗'));a.href='https://www.youtube.com/watch?v='+yt.youtube;a.target='_blank';a.rel='noopener noreferrer';actions.append(a);cap.append(actions);}article.append(preview,cap);grid.append(article);});wrap.append(head,grid);section.append(wrap);root.append(section);});
+if(!ready){root.append(el('p','wrap empty-state',tr('Ladataan projekteja…','Loading projects…')));}else if(!root.children.length){root.append(el('p','wrap empty-state',tr('Projektit julkaistaan pian.','Projects will be published soon.')));}root.setAttribute('aria-busy',String(!ready));}
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{language=b.dataset.lang;try{localStorage.setItem('portfolio-language-v2',language);}catch(e){}render();}));const menu=document.getElementById('menu'),navlinks=document.getElementById('navlinks');menu.addEventListener('click',()=>{const open=navlinks.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navlinks.classList.remove('open');menu.setAttribute('aria-expanded','false');}));document.getElementById('close-gallery').addEventListener('click',()=>gallery.close());document.getElementById('gallery-prev').addEventListener('click',()=>step(-1));document.getElementById('gallery-next').addEventListener('click',()=>step(1));gallery.addEventListener('keydown',e=>{if(['VIDEO','IFRAME','INPUT','TEXTAREA'].includes(e.target.tagName))return;if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();step(e.key==='ArrowLeft'?-1:1);}});gallery.addEventListener('click',e=>{if(e.target===gallery){const r=gallery.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)gallery.close();}});gallery.addEventListener('close',()=>{document.getElementById('gallery-stage').replaceChildren();activeProject=null;lastFocus?.focus();});render();Promise.all(sections.flatMap(s=>s.projects.map(resolveProject))).then(()=>{ready=true;render();if(location.hash){const target=document.getElementById(location.hash.slice(1));if(target)target.scrollIntoView({behavior:'instant'});}});
 </script>
 </body>
 </html>
