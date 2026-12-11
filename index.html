@@ -501,6 +501,32 @@ const sections = [
     "projects": [
       {
         "title": [
+          "KHALEPA – Do Epic Shit",
+          "KHALEPA – Do Epic Shit"
+        ],
+        "type": [
+          "Levynkansisuunnittelu",
+          "Album cover design"
+        ],
+        "desc": [
+          "Kuvitteellisen punk-albumin etu- ja takakansi. Urbaania valokuvausta, rosoista typografiaa ja kollaasimaista kuvankäsittelyä.",
+          "Front and back covers for a fictional punk album, combining urban photography, rough typography and collage-style image editing."
+        ],
+        "media": [
+          {
+            "file": "cover_punk_khalepa_1.jpg"
+          },
+          {
+            "file": "cover_punk_back_1.jpg"
+          }
+        ],
+        "folder": "assets/graphic-design/",
+        "ratio": "1/1",
+        "fit": "contain",
+        "preview": "cover_punk_khalepa_1.jpg"
+      },
+      {
+        "title": [
           "Joulukortti – 40 %",
           "Christmas card – 40%"
         ],
@@ -832,7 +858,7 @@ const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=
 const isVideo=n=>/\.(mp4|webm|ogg)$/i.test(n||'');const isPDF=n=>/\.pdf$/i.test(n||'');
 const validYoutube=id=>/^[\w-]{11}$/.test(id||'');
 let activeProject=null,activeIndex=0,lastFocus=null,ready=false;
-const assetManifest = new Set(["assets/film-motion/hampurilaisravintola/poster.jpg", "assets/film-motion/koripallo/poster.jpg", "assets/film-motion/minun-paiva/poster.jpg", "assets/graphic-design/cafe-roman/cafe-roman-1.jpg", "assets/graphic-design/cafe-roman/cafe-roman-2.jpg", "assets/graphic-design/christmas-67/animation.gif", "assets/graphic-design/christmas-67/card.jpg", "assets/graphic-design/christmas-card/joulukortti-40.jpg", "assets/graphic-design/greed/greed.jpg", "assets/graphic-design/halloween/animation.gif", "assets/graphic-design/halloween/card.jpg", "assets/graphic-design/its-just-an-a/its-just-an-a.jpg", "assets/graphic-design/postipuisto/IMG_0300.JPG", "assets/graphic-design/postipuisto/IMG_0325.JPG", "assets/graphic-design/postipuisto/IMG_0340.JPG", "assets/graphic-design/postipuisto/IMG_0344.JPG", "assets/graphic-design/postipuisto/IMG_0356.JPG", "assets/graphic-design/postipuisto/IMG_0362.JPG", "assets/graphic-design/postipuisto/poster.jpg", "assets/graphic-design/selected-works/business-card.jpg", "assets/graphic-design/selected-works/sticker-cutlines.jpg", "assets/graphic-design/selected-works/stickers.jpg", "assets/graphic-design/team-brochure/cover-1.jpg", "assets/graphic-design/team-brochure/cover-2.jpg", "assets/graphic-design/team-brochure/page.jpg", "assets/photography/autumn-kapyla/010.jpg", "assets/photography/autumn-kapyla/048.jpg", "assets/photography/autumn-kapyla/058.jpg", "assets/photography/autumn-kapyla/083.jpg", "assets/photography/autumn-kapyla/092.jpg", "assets/photography/autumn-kapyla/094.jpg", "assets/photography/autumn-kapyla/126.jpg", "assets/photography/autumn-kapyla/151.jpg", "assets/photography/autumn-kapyla/178.jpg", "assets/photography/autumn-kapyla/224.jpg", "assets/photography/nature-as-designer/luonto-muotoilijana-portfolio.pdf", "assets/photography/nature-as-designer/nature-cover.jpg", "assets/photography/nature-as-designer/nature-spread.jpg", "assets/photography/stadin-arki/IMG_8768.jpg", "assets/photography/stadin-arki/IMG_8778.jpg", "assets/photography/stadin-arki/IMG_8788.jpg", "assets/photography/stadin-arki/IMG_8795.jpg", "assets/photography/stadin-arki/IMG_8796.jpg", "assets/photography/tuomaan-markkinat/002.jpg", "assets/photography/tuomaan-markkinat/004.jpg", "assets/photography/tuomaan-markkinat/006.jpg", "assets/photography/tuomaan-markkinat/007.jpg", "assets/photography/tuomaan-markkinat/008.jpg", "assets/photography/tuomaan-markkinat/011.jpg", "assets/photography/tuomaan-markkinat/014.jpg", "assets/photography/tuomaan-markkinat/015.jpg", "assets/photography/tuomaan-markkinat/016.jpg", "assets/photography/tuomaan-markkinat/020.jpg"]);
+const assetManifest = new Set(["assets/graphic-design/cover_punk_khalepa_1.jpg", "assets/graphic-design/cover_punk_back_1.jpg", "assets/film-motion/hampurilaisravintola/poster.jpg", "assets/film-motion/koripallo/poster.jpg", "assets/film-motion/minun-paiva/poster.jpg", "assets/graphic-design/cafe-roman/cafe-roman-1.jpg", "assets/graphic-design/cafe-roman/cafe-roman-2.jpg", "assets/graphic-design/christmas-67/animation.gif", "assets/graphic-design/christmas-67/card.jpg", "assets/graphic-design/christmas-card/joulukortti-40.jpg", "assets/graphic-design/greed/greed.jpg", "assets/graphic-design/halloween/animation.gif", "assets/graphic-design/halloween/card.jpg", "assets/graphic-design/its-just-an-a/its-just-an-a.jpg", "assets/graphic-design/postipuisto/IMG_0300.JPG", "assets/graphic-design/postipuisto/IMG_0325.JPG", "assets/graphic-design/postipuisto/IMG_0340.JPG", "assets/graphic-design/postipuisto/IMG_0344.JPG", "assets/graphic-design/postipuisto/IMG_0356.JPG", "assets/graphic-design/postipuisto/IMG_0362.JPG", "assets/graphic-design/postipuisto/poster.jpg", "assets/graphic-design/selected-works/business-card.jpg", "assets/graphic-design/selected-works/sticker-cutlines.jpg", "assets/graphic-design/selected-works/stickers.jpg", "assets/graphic-design/team-brochure/cover-1.jpg", "assets/graphic-design/team-brochure/cover-2.jpg", "assets/graphic-design/team-brochure/page.jpg", "assets/photography/autumn-kapyla/010.jpg", "assets/photography/autumn-kapyla/048.jpg", "assets/photography/autumn-kapyla/058.jpg", "assets/photography/autumn-kapyla/083.jpg", "assets/photography/autumn-kapyla/092.jpg", "assets/photography/autumn-kapyla/094.jpg", "assets/photography/autumn-kapyla/126.jpg", "assets/photography/autumn-kapyla/151.jpg", "assets/photography/autumn-kapyla/178.jpg", "assets/photography/autumn-kapyla/224.jpg", "assets/photography/nature-as-designer/luonto-muotoilijana-portfolio.pdf", "assets/photography/nature-as-designer/nature-cover.jpg", "assets/photography/nature-as-designer/nature-spread.jpg", "assets/photography/stadin-arki/IMG_8768.jpg", "assets/photography/stadin-arki/IMG_8778.jpg", "assets/photography/stadin-arki/IMG_8788.jpg", "assets/photography/stadin-arki/IMG_8795.jpg", "assets/photography/stadin-arki/IMG_8796.jpg", "assets/photography/tuomaan-markkinat/002.jpg", "assets/photography/tuomaan-markkinat/004.jpg", "assets/photography/tuomaan-markkinat/006.jpg", "assets/photography/tuomaan-markkinat/007.jpg", "assets/photography/tuomaan-markkinat/008.jpg", "assets/photography/tuomaan-markkinat/011.jpg", "assets/photography/tuomaan-markkinat/014.jpg", "assets/photography/tuomaan-markkinat/015.jpg", "assets/photography/tuomaan-markkinat/016.jpg", "assets/photography/tuomaan-markkinat/020.jpg"]);
 async function exists(path){return assetManifest.has(path);}
 async function locate(p,name){if(!name)return null;const full=p.folder+name;if(await exists(full))return full;if(await exists(name))return name;return null;}
 async function resolveProject(p){const [cover,items]=await Promise.all([locate(p,p.preview),Promise.all(p.media.map(async item=>{if(validYoutube(item.youtube)){return {...item,kind:'youtube',posterPath:await locate(p,item.poster)};}const path=await locate(p,item.file);if(!path)return null;const kind=isPDF(item.file)?'pdf':isVideo(item.file)?'video':'image';return {...item,path,kind,posterPath:kind==='video'?await locate(p,item.poster):null};}))]);p.coverPath=cover;p.available=items.filter(Boolean);}
