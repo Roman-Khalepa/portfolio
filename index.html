@@ -135,7 +135,7 @@ img,video{display:block;width:100%;height:auto}
   .hero{grid-template-columns:minmax(0,1fr)}
   .hero-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px 14px;text-align:left}
 }
-@media(max-width:800px){
+@media(max-width:1080px){
   :root{--header-offset:72px}
   .nav{min-height:58px;gap:10px;flex-wrap:wrap}
   .mobile-menu{display:block;margin-left:auto}
@@ -278,11 +278,22 @@ img,video{display:block;width:100%;height:auto}
 }
 #selected .project-grid{grid-template-columns:repeat(2,minmax(0,1fr));--preview-height:clamp(300px,32vw,475px)}
 @media(max-width:700px){#selected .project-grid{grid-template-columns:1fr;--preview-height:min(80vw,390px)}}
+#motion .project-grid{grid-template-columns:repeat(2,minmax(0,1fr));--preview-height:clamp(250px,29vw,425px)}
+#motion .preview img{object-fit:contain}
+.dialog:has(.gallery-video video){max-width:760px}
+.gallery-video video{max-width:100%;object-fit:contain}
+@media(max-width:700px){#motion .project-grid{grid-template-columns:1fr;--preview-height:clamp(210px,65vw,335px)}#motion .project:first-child .preview{max-height:48svh}#motion .project:first-child img{max-height:48svh}}
+#archive .project-grid{grid-template-columns:repeat(2,minmax(0,1fr));--preview-height:clamp(230px,31vw,440px)}
+#archive .preview{background:#e5e3dd;padding:5%;height:var(--preview-height);grid-template: minmax(0,1fr) / minmax(0,1fr)}
+#archive .preview img{height:100%;width:100%;object-fit:contain;filter:drop-shadow(0 3px 6px #0001)}
+@media(max-width:700px){#archive .project-grid{grid-template-columns:1fr}}
+.plate{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;font-size:.82rem}
+.plate a{color:inherit;text-decoration:underline}
 </style>
 </head>
 <body id="top">
 <a class="skip" href="#main" data-fi="Siirry sisältöön" data-en="Skip to content">Skip to content</a>
-<header class="header"><nav class="wrap nav" aria-label="Main navigation"><a class="wordmark" href="#top">Roman Khalepa</a><div class="navlinks" id="navlinks"><a href="#photo" data-fi="Valokuvaus" data-en="Photography">Photography</a><a href="#design" data-fi="Suunnittelu" data-en="Design">Design</a><a href="#small" data-fi="Pienet työt" data-en="Small Projects">Small Projects</a><a href="#motion" data-fi="Video ja animaatio" data-en="Film & motion">Film &amp; motion</a><a href="#projects" data-fi="Muut projektit" data-en="Other projects">Other projects</a><a href="#about" data-fi="Tietoa minusta" data-en="About">About</a><a href="#contact" data-fi="Yhteystiedot" data-en="Contact">Contact</a></div><button class="mobile-menu" id="menu" aria-controls="navlinks" aria-expanded="false" data-fi="Valikko" data-en="Menu">Menu</button><div class="languages" aria-label="Language"><button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button><button type="button" data-lang="fi" lang="fi" aria-pressed="false">FI</button></div></nav></header>
+<header class="header"><nav class="wrap nav" aria-label="Main navigation"><a class="wordmark" href="#top">Roman Khalepa</a><div class="navlinks" id="navlinks"><a href="#design" data-fi="Suunnittelu" data-en="Design">Design</a><a href="#small" data-fi="Pienet työt" data-en="Small Projects">Small Projects</a><a href="#motion" data-fi="Video ja animaatio" data-en="Film & motion">Film &amp; motion</a><a href="#archive" data-fi="Arkisto" data-en="Archive">Archive</a><a href="#photo" data-fi="Valokuvaus" data-en="Photography">Photography</a><a href="#projects" data-fi="Muut projektit" data-en="Other projects">Other projects</a><a href="#about" data-fi="Tietoa minusta" data-en="About">About</a><a href="#contact" data-fi="Yhteystiedot" data-en="Contact">Contact</a></div><button class="mobile-menu" id="menu" aria-controls="navlinks" aria-expanded="false" data-fi="Valikko" data-en="Menu">Menu</button><div class="languages" aria-label="Language"><button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button><button type="button" data-lang="fi" lang="fi" aria-pressed="false">FI</button></div></nav></header>
 <main id="main">
 <section class="wrap hero">
   <div>
@@ -379,159 +390,6 @@ const sections = [
         "ratio": "3/4",
         "fit": "contain",
         "preview": "assets/graphic-design/greed/greed-preview.webp"
-      }
-    ]
-  },
-  {
-    "id": "photo",
-    "fi": "Valokuvaus",
-    "en": "Photography",
-    "intro": [
-      "Valokuvia ympäristöstä, luonnosta ja arjen yksityiskohdista.",
-      "Photographs of the environment, nature and everyday details."
-    ],
-    "dark": true,
-    "projects": [
-      {
-        "title": [
-          "Tuomaan Markkinat",
-          "Tuomaan Markkinat – Helsinki Christmas Market"
-        ],
-        "type": [
-          "Asiakasprojekti / valokuvaus ja video",
-          "Client project / photography & video"
-        ],
-        "desc": [
-          "Stadin AO:n asiakasprojekti ja näyttötyö. Kymmenen valokuvaa ja pystysuuntainen tapahtumavideo Tuomaan Markkinoilta. Kuvissa painottuvat ihmiset, kohtaamiset ja joulutorin tunnelma.",
-          "A Stadin AO client project and competence demonstration. Ten photographs and a vertical event video from Helsinki Christmas Market, focusing on people, encounters and the atmosphere."
-        ],
-        "media": [
-          {
-            "file": "002.jpg"
-          },
-          {
-            "file": "004.jpg"
-          },
-          {
-            "file": "006.jpg"
-          },
-          {
-            "file": "007.jpg"
-          },
-          {
-            "file": "008.jpg"
-          },
-          {
-            "file": "011.jpg"
-          },
-          {
-            "file": "014.jpg"
-          },
-          {
-            "file": "015.jpg"
-          },
-          {
-            "file": "016.jpg"
-          },
-          {
-            "file": "020.jpg"
-          },
-          {
-            "youtube": "KgNYrHePH2g",
-            "vertical": true
-          }
-        ],
-        "folder": "assets/photography/tuomaan-markkinat/",
-        "ratio": "3/2",
-        "fit": "contain",
-        "size": "wide",
-        "photoGrid": true,
-        "preview": "assets/photography/tuomaan-markkinat/002-preview.webp"
-      },
-      {
-        "title": [
-          "Syksy Käpylässä",
-          "Autumn in Käpylä"
-        ],
-        "type": [
-          "Valokuvaus",
-          "Photography"
-        ],
-        "desc": [
-          "Syksyinen kuvasarja Käpylän kaupunkiympäristöstä, kuvattu puhelimella.",
-          "An autumn photo series of the urban environment in Käpylä, photographed with a phone."
-        ],
-        "media": [
-          {
-            "file": "010.jpg"
-          },
-          {
-            "file": "048.jpg"
-          },
-          {
-            "file": "058.jpg"
-          },
-          {
-            "file": "083.jpg"
-          },
-          {
-            "file": "092.jpg"
-          },
-          {
-            "file": "094.jpg"
-          },
-          {
-            "file": "126.jpg"
-          },
-          {
-            "file": "151.jpg"
-          },
-          {
-            "file": "178.jpg"
-          },
-          {
-            "file": "224.jpg"
-          }
-        ],
-        "folder": "assets/photography/autumn-kapyla/",
-        "ratio": "3/4",
-        "fit": "contain",
-        "preview": "assets/photography/autumn-kapyla/010-preview.webp"
-      },
-      {
-        "title": [
-          "Stadin AO:n arki",
-          "Everyday life at Stadin AO"
-        ],
-        "type": [
-          "Somevalokuvaus",
-          "Social media photography"
-        ],
-        "desc": [
-          "Viiden kuvan sarja opiskelijoiden yhteisöllisestä arjesta ja vapaa-ajasta. Suunniteltu sosiaalisen median käyttöön.",
-          "A five-image series of student community life and leisure, designed for social media."
-        ],
-        "media": [
-          {
-            "file": "IMG_8768.jpg"
-          },
-          {
-            "file": "IMG_8795.jpg"
-          },
-          {
-            "file": "IMG_8796.jpg"
-          },
-          {
-            "file": "IMG_8778.jpg"
-          },
-          {
-            "file": "IMG_8788.jpg"
-          }
-        ],
-        "folder": "assets/photography/stadin-arki/",
-        "ratio": "1/1",
-        "fit": "contain",
-        "preview": "assets/photography/stadin-arki/IMG_8768.jpg"
       }
     ]
   },
@@ -822,6 +680,43 @@ const sections = [
     "projects": [
       {
         "title": [
+          "Räikee – Asuntojen markkinointivideot",
+          "Räikee — Property marketing videos"
+        ],
+        "type": [
+          "Kuva-animaatio ja leikkaus",
+          "Photo animation & editing"
+        ],
+        "desc": [
+          "Animoin asiakkaan valokuvat kahdeksi pystyvideoksi. Seurasin liikettä käsin, rakensin siirtymät ja leikkasin videot.",
+          "I animated the client’s still photographs for two vertical films. I tracked motion by hand, built transitions and edited both sequences."
+        ],
+        "media": [
+          {
+            "file": "Raikee_Jyvaskyla.mp4",
+            "poster": "Raikee_Jyvaskyla.webp",
+            "caption": [
+              "Jyväskylä",
+              "Jyväskylä"
+            ],
+            "vertical": true
+          },
+          {
+            "file": "Raikee_Ready_2.mp4",
+            "poster": "Raikee_Ready_2.webp",
+            "caption": [
+              "Ready 2",
+              "Ready 2"
+            ],
+            "vertical": true
+          }
+        ],
+        "folder": "assets/film-motion/raikee/",
+        "preview": "Raikee_Jyvaskyla.webp",
+        "ratio": "9/16"
+      },
+      {
+        "title": [
           "Hampurilaisravintola",
           "Burger restaurant"
         ],
@@ -893,6 +788,249 @@ const sections = [
         "preview": "assets/film-motion/minun-paiva/poster-preview.webp"
       }
     ]
+  },
+  {
+    "id": "archive",
+    "fi": "Valikoituja arkistotöitä",
+    "en": "Selected professional archive",
+    "intro": [
+      "Toimituksellinen suunnittelu · 2010",
+      "Editorial design · 2010"
+    ],
+    "projects": [
+      {
+        "folder": "assets/archive/vremya/",
+        "title": [
+          "Время и мы",
+          "Время и мы"
+        ],
+        "type": [
+          "Lehtiuudistus · 2010",
+          "Newspaper redesign · 2010"
+        ],
+        "desc": [
+          "Uudistin lehden ulkoasun. Numerot 31 ja 40 (16 ja 20 sivua) näyttävät, miten sama palstajako jäsentää uutisia, ilmoituksia ja keskiaukeamia.",
+          "I redesigned the newspaper’s visual system. Issues 31 and 40 (16 and 20 pages) show how the column grid accommodates news, advertisements and centre spreads."
+        ],
+        "media": [
+          {
+            "file": "3-10.webp",
+            "caption": [
+              "Nro 40 · s. 10–11 · Ympäristöteema",
+              "No. 40 · pp. 10–11 · Environment section"
+            ]
+          },
+          {
+            "file": "2-1.webp",
+            "caption": [
+              "Nro 31 · Etusivu",
+              "No. 31 · Front page"
+            ]
+          },
+          {
+            "file": "2-2.webp",
+            "caption": [
+              "Nro 31 · s. 2–3 · Uutiset",
+              "No. 31 · pp. 2–3 · News"
+            ]
+          },
+          {
+            "file": "2-8.webp",
+            "caption": [
+              "Nro 31 · s. 8–9 · Ilmoitukset ja reportaasi",
+              "No. 31 · pp. 8–9 · Advertising and feature"
+            ]
+          },
+          {
+            "file": "0-1.webp",
+            "caption": [
+              "Nro 18 · s. 9 · Nelivärisivu",
+              "No. 18 · p. 9 · Full-colour page"
+            ]
+          }
+        ],
+        "preview": "preview.webp",
+        "ratio": "4/3"
+      },
+      {
+        "folder": "assets/archive/henoh/",
+        "title": [
+          "L. Henoh · Kirjan taitto",
+          "L. Henoh · Book design"
+        ],
+        "type": [
+          "Ulkoasu ja taitto · 2010",
+          "Design & typesetting · 2010"
+        ],
+        "desc": [
+          "Suunnittelin ja taitoin 177-sivuisen kirjan painovalmiin vedoksen. Osien aloitussivut, otsikot ja sivunumerot rytmittävät pitkää tekstiä.",
+          "I designed and typeset a 177-page print proof. Part titles interrupt the continuous text, while fine rules and outer page numbers anchor the reading columns."
+        ],
+        "media": [
+          {
+            "file": "1-56.webp",
+            "caption": [
+              "S. 56–57 · Toisen osan alku",
+              "pp. 56–57 · Opening of part two"
+            ]
+          },
+          {
+            "file": "1-4.webp",
+            "caption": [
+              "S. 4–5 · Luvun alku",
+              "pp. 4–5 · Chapter opening"
+            ]
+          },
+          {
+            "file": "1-58.webp",
+            "caption": [
+              "S. 58–59 · Vuoropuhelu",
+              "pp. 58–59 · Dialogue"
+            ]
+          }
+        ],
+        "preview": "preview.webp",
+        "ratio": "4/3"
+      }
+    ]
+  },
+  {
+    "id": "photo",
+    "fi": "Valokuvaus",
+    "en": "Photography",
+    "intro": [
+      "Valokuvia ympäristöstä, luonnosta ja arjen yksityiskohdista.",
+      "Photographs of the environment, nature and everyday details."
+    ],
+    "dark": false,
+    "projects": [
+      {
+        "title": [
+          "Tuomaan Markkinat",
+          "Tuomaan Markkinat – Helsinki Christmas Market"
+        ],
+        "type": [
+          "Asiakasprojekti / valokuvaus ja video",
+          "Client project / photography & video"
+        ],
+        "desc": [
+          "Viisi kuvaa ja pystyvideo Helsingin Tuomaan Markkinoilta. Stadin AO:n asiakasprojekti.",
+          "Five photographs and a vertical film from Helsinki’s Christmas market. A client project at Stadin AO."
+        ],
+        "media": [
+          {
+            "file": "7993.webp"
+          },
+          {
+            "file": "7854.webp"
+          },
+          {
+            "file": "004.jpg"
+          },
+          {
+            "file": "7969.webp"
+          },
+          {
+            "file": "006.jpg"
+          },
+          {
+            "youtube": "KgNYrHePH2g",
+            "vertical": true
+          }
+        ],
+        "folder": "assets/photography/tuomaan-markkinat/",
+        "ratio": "3/2",
+        "fit": "contain",
+        "size": "wide",
+        "photoGrid": true,
+        "preview": "vendor.webp"
+      },
+      {
+        "title": [
+          "Syksy Käpylässä",
+          "Autumn in Käpylä"
+        ],
+        "type": [
+          "Valokuvaus",
+          "Photography"
+        ],
+        "desc": [
+          "Syksyinen kuvasarja Käpylän kaupunkiympäristöstä, kuvattu puhelimella.",
+          "An autumn photo series of the urban environment in Käpylä, photographed with a phone."
+        ],
+        "media": [
+          {
+            "file": "010.jpg"
+          },
+          {
+            "file": "048.jpg"
+          },
+          {
+            "file": "058.jpg"
+          },
+          {
+            "file": "083.jpg"
+          },
+          {
+            "file": "092.jpg"
+          },
+          {
+            "file": "094.jpg"
+          },
+          {
+            "file": "126.jpg"
+          },
+          {
+            "file": "151.jpg"
+          },
+          {
+            "file": "178.jpg"
+          },
+          {
+            "file": "224.jpg"
+          }
+        ],
+        "folder": "assets/photography/autumn-kapyla/",
+        "ratio": "3/4",
+        "fit": "contain",
+        "preview": "assets/photography/autumn-kapyla/010-preview.webp"
+      },
+      {
+        "title": [
+          "Stadin AO:n arki",
+          "Everyday life at Stadin AO"
+        ],
+        "type": [
+          "Somevalokuvaus",
+          "Social media photography"
+        ],
+        "desc": [
+          "Viiden kuvan sarja opiskelijoiden yhteisöllisestä arjesta ja vapaa-ajasta. Suunniteltu sosiaalisen median käyttöön.",
+          "A five-image series of student community life and leisure, designed for social media."
+        ],
+        "media": [
+          {
+            "file": "IMG_8768.jpg"
+          },
+          {
+            "file": "IMG_8795.jpg"
+          },
+          {
+            "file": "IMG_8796.jpg"
+          },
+          {
+            "file": "IMG_8778.jpg"
+          },
+          {
+            "file": "IMG_8788.jpg"
+          }
+        ],
+        "folder": "assets/photography/stadin-arki/",
+        "ratio": "1/1",
+        "fit": "contain",
+        "preview": "assets/photography/stadin-arki/IMG_8768.jpg"
+      }
+    ]
   }
 ];
 const contact={email:'romkokhalepa@gmail.com',linkedin:'https://www.linkedin.com/in/khaleparoman',facebook:'https://www.facebook.com/romkokhalepa',pinterest:'https://pin.it/4XNqW08Zd',flickr:'https://www.flickr.com/photos/205059784@N06/'};
@@ -906,7 +1044,7 @@ const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=
 const isVideo=n=>/\.(mp4|webm|ogg)$/i.test(n||'');const isPDF=n=>/\.pdf$/i.test(n||'');
 const validYoutube=id=>/^[\w-]{11}$/.test(id||'');
 let activeProject=null,activeIndex=0,lastFocus=null,ready=false;
-const assetManifest = new Set(["assets/photography/nature-as-designer/spread-2-3.webp", "assets/photography/nature-as-designer/spread-4-5.webp", "assets/photography/nature-as-designer/spread-6-7.webp", "assets/graphic-design/halloween/card.mp4", "assets/photography/nature-as-designer/nature-cover-preview.webp", "assets/graphic-design/greed/greed-preview.webp", "assets/photography/tuomaan-markkinat/002-preview.webp", "assets/photography/autumn-kapyla/010-preview.webp", "assets/photography/stadin-arki/IMG_8768.jpg", "assets/graphic-design/cover_punk_khalepa_1-preview.webp", "assets/graphic-design/christmas-card/joulukortti-40-preview.webp", "assets/graphic-design/its-just-an-a/its-just-an-a-preview.webp", "assets/graphic-design/cafe-roman/cafe-roman-1-preview.webp", "assets/graphic-design/team-brochure/cover-2-preview.webp", "assets/graphic-design/postipuisto/poster-preview.webp", "assets/graphic-design/halloween/card-preview.webp", "assets/graphic-design/christmas-67/card-preview.webp", "assets/graphic-design/selected-works/stickers-preview.webp", "assets/film-motion/hampurilaisravintola/poster-preview.webp", "assets/film-motion/koripallo/poster-preview.webp", "assets/film-motion/minun-paiva/poster-preview.webp", "assets/graphic-design/cover_punk_khalepa_1.jpg", "assets/graphic-design/cover_punk_back_1.jpg", "assets/film-motion/hampurilaisravintola/poster.jpg", "assets/film-motion/koripallo/poster.jpg", "assets/film-motion/minun-paiva/poster.jpg", "assets/graphic-design/cafe-roman/cafe-roman-1.jpg", "assets/graphic-design/cafe-roman/cafe-roman-2.jpg", "assets/graphic-design/christmas-67/animation.gif", "assets/graphic-design/christmas-67/card.jpg", "assets/graphic-design/christmas-card/joulukortti-40.jpg", "assets/graphic-design/greed/greed.jpg", "assets/graphic-design/halloween/animation.gif", "assets/graphic-design/halloween/card.jpg", "assets/graphic-design/its-just-an-a/its-just-an-a.jpg", "assets/graphic-design/postipuisto/IMG_0300.JPG", "assets/graphic-design/postipuisto/IMG_0325.JPG", "assets/graphic-design/postipuisto/IMG_0340.JPG", "assets/graphic-design/postipuisto/IMG_0344.JPG", "assets/graphic-design/postipuisto/IMG_0356.JPG", "assets/graphic-design/postipuisto/IMG_0362.JPG", "assets/graphic-design/postipuisto/poster.jpg", "assets/graphic-design/selected-works/business-card.jpg", "assets/graphic-design/selected-works/sticker-cutlines.jpg", "assets/graphic-design/selected-works/stickers.jpg", "assets/graphic-design/team-brochure/cover-1.jpg", "assets/graphic-design/team-brochure/cover-2.jpg", "assets/graphic-design/team-brochure/page.jpg", "assets/photography/autumn-kapyla/010.jpg", "assets/photography/autumn-kapyla/048.jpg", "assets/photography/autumn-kapyla/058.jpg", "assets/photography/autumn-kapyla/083.jpg", "assets/photography/autumn-kapyla/092.jpg", "assets/photography/autumn-kapyla/094.jpg", "assets/photography/autumn-kapyla/126.jpg", "assets/photography/autumn-kapyla/151.jpg", "assets/photography/autumn-kapyla/178.jpg", "assets/photography/autumn-kapyla/224.jpg", "assets/photography/nature-as-designer/luonto-muotoilijana-portfolio.pdf", "assets/photography/nature-as-designer/nature-cover.jpg", "assets/photography/nature-as-designer/nature-spread.jpg", "assets/photography/stadin-arki/IMG_8768.jpg", "assets/photography/stadin-arki/IMG_8778.jpg", "assets/photography/stadin-arki/IMG_8788.jpg", "assets/photography/stadin-arki/IMG_8795.jpg", "assets/photography/stadin-arki/IMG_8796.jpg", "assets/photography/tuomaan-markkinat/002.jpg", "assets/photography/tuomaan-markkinat/004.jpg", "assets/photography/tuomaan-markkinat/006.jpg", "assets/photography/tuomaan-markkinat/007.jpg", "assets/photography/tuomaan-markkinat/008.jpg", "assets/photography/tuomaan-markkinat/011.jpg", "assets/photography/tuomaan-markkinat/014.jpg", "assets/photography/tuomaan-markkinat/015.jpg", "assets/photography/tuomaan-markkinat/016.jpg", "assets/photography/tuomaan-markkinat/020.jpg"]);
+const assetManifest = new Set(["assets/archive/vremya/3-10.webp", "assets/archive/vremya/preview.webp", "assets/archive/vremya/2-1.webp", "assets/archive/vremya/2-2.webp", "assets/archive/vremya/2-8.webp", "assets/archive/vremya/0-1.webp", "assets/archive/henoh/1-56.webp", "assets/archive/henoh/preview.webp", "assets/archive/henoh/1-4.webp", "assets/archive/henoh/1-58.webp", "assets/photography/tuomaan-markkinat/7854.webp", "assets/photography/tuomaan-markkinat/7993.webp", "assets/photography/tuomaan-markkinat/vendor.webp", "assets/photography/tuomaan-markkinat/7969.webp", "assets/film-motion/raikee/Raikee_Jyvaskyla.mp4", "assets/film-motion/raikee/Raikee_Jyvaskyla.webp", "assets/film-motion/raikee/Raikee_Ready_2.mp4", "assets/film-motion/raikee/Raikee_Ready_2.webp", "assets/photography/nature-as-designer/spread-2-3.webp", "assets/photography/nature-as-designer/spread-4-5.webp", "assets/photography/nature-as-designer/spread-6-7.webp", "assets/graphic-design/halloween/card.mp4", "assets/photography/nature-as-designer/nature-cover-preview.webp", "assets/graphic-design/greed/greed-preview.webp", "assets/photography/tuomaan-markkinat/002-preview.webp", "assets/photography/autumn-kapyla/010-preview.webp", "assets/photography/stadin-arki/IMG_8768.jpg", "assets/graphic-design/cover_punk_khalepa_1-preview.webp", "assets/graphic-design/christmas-card/joulukortti-40-preview.webp", "assets/graphic-design/its-just-an-a/its-just-an-a-preview.webp", "assets/graphic-design/cafe-roman/cafe-roman-1-preview.webp", "assets/graphic-design/team-brochure/cover-2-preview.webp", "assets/graphic-design/postipuisto/poster-preview.webp", "assets/graphic-design/halloween/card-preview.webp", "assets/graphic-design/christmas-67/card-preview.webp", "assets/graphic-design/selected-works/stickers-preview.webp", "assets/film-motion/hampurilaisravintola/poster-preview.webp", "assets/film-motion/koripallo/poster-preview.webp", "assets/film-motion/minun-paiva/poster-preview.webp", "assets/graphic-design/cover_punk_khalepa_1.jpg", "assets/graphic-design/cover_punk_back_1.jpg", "assets/film-motion/hampurilaisravintola/poster.jpg", "assets/film-motion/koripallo/poster.jpg", "assets/film-motion/minun-paiva/poster.jpg", "assets/graphic-design/cafe-roman/cafe-roman-1.jpg", "assets/graphic-design/cafe-roman/cafe-roman-2.jpg", "assets/graphic-design/christmas-67/animation.gif", "assets/graphic-design/christmas-67/card.jpg", "assets/graphic-design/christmas-card/joulukortti-40.jpg", "assets/graphic-design/greed/greed.jpg", "assets/graphic-design/halloween/animation.gif", "assets/graphic-design/halloween/card.jpg", "assets/graphic-design/its-just-an-a/its-just-an-a.jpg", "assets/graphic-design/postipuisto/IMG_0300.JPG", "assets/graphic-design/postipuisto/IMG_0325.JPG", "assets/graphic-design/postipuisto/IMG_0340.JPG", "assets/graphic-design/postipuisto/IMG_0344.JPG", "assets/graphic-design/postipuisto/IMG_0356.JPG", "assets/graphic-design/postipuisto/IMG_0362.JPG", "assets/graphic-design/postipuisto/poster.jpg", "assets/graphic-design/selected-works/business-card.jpg", "assets/graphic-design/selected-works/sticker-cutlines.jpg", "assets/graphic-design/selected-works/stickers.jpg", "assets/graphic-design/team-brochure/cover-1.jpg", "assets/graphic-design/team-brochure/cover-2.jpg", "assets/graphic-design/team-brochure/page.jpg", "assets/photography/autumn-kapyla/010.jpg", "assets/photography/autumn-kapyla/048.jpg", "assets/photography/autumn-kapyla/058.jpg", "assets/photography/autumn-kapyla/083.jpg", "assets/photography/autumn-kapyla/092.jpg", "assets/photography/autumn-kapyla/094.jpg", "assets/photography/autumn-kapyla/126.jpg", "assets/photography/autumn-kapyla/151.jpg", "assets/photography/autumn-kapyla/178.jpg", "assets/photography/autumn-kapyla/224.jpg", "assets/photography/nature-as-designer/luonto-muotoilijana-portfolio.pdf", "assets/photography/nature-as-designer/nature-cover.jpg", "assets/photography/nature-as-designer/nature-spread.jpg", "assets/photography/stadin-arki/IMG_8768.jpg", "assets/photography/stadin-arki/IMG_8778.jpg", "assets/photography/stadin-arki/IMG_8788.jpg", "assets/photography/stadin-arki/IMG_8795.jpg", "assets/photography/stadin-arki/IMG_8796.jpg", "assets/photography/tuomaan-markkinat/002.jpg", "assets/photography/tuomaan-markkinat/004.jpg", "assets/photography/tuomaan-markkinat/006.jpg", "assets/photography/tuomaan-markkinat/007.jpg", "assets/photography/tuomaan-markkinat/008.jpg", "assets/photography/tuomaan-markkinat/011.jpg", "assets/photography/tuomaan-markkinat/014.jpg", "assets/photography/tuomaan-markkinat/015.jpg", "assets/photography/tuomaan-markkinat/016.jpg", "assets/photography/tuomaan-markkinat/020.jpg"]);
 async function exists(path){return assetManifest.has(path);}
 async function locate(p,name){if(!name)return null;const full=p.folder+name;if(await exists(full))return full;if(await exists(name))return name;return null;}
 async function resolveProject(p){const [cover,items]=await Promise.all([locate(p,p.preview),Promise.all(p.media.map(async item=>{if(validYoutube(item.youtube)){return {...item,kind:'youtube',posterPath:await locate(p,item.poster)};}const path=await locate(p,item.file);if(!path)return null;const kind=isPDF(item.file)?'pdf':isVideo(item.file)?'video':'image';return {...item,path,kind,posterPath:kind==='video'?await locate(p,item.poster):null};}))]);p.coverPath=cover;p.available=items.filter(Boolean);}
@@ -944,8 +1082,9 @@ function galleryItem(){
   }else if(item.kind==='video'){
     const video=el('video');
     video.controls=true;
+    video.muted=true;
+    video.defaultMuted=true;
     if(activeProject.pair){
-      video.muted=true;
       video.loop=true;
       video.autoplay=!matchMedia('(prefers-reduced-motion: reduce)').matches;
     }
@@ -979,6 +1118,18 @@ function galleryItem(){
     fig.append(panel);
   }
   stage.append(fig);
+  if(item.caption){
+    const row=el('div','plate',langText(item.caption));
+    if(item.kind==='image'){
+      const full=el('a','',tr('Avaa täysikokoisena ↗','Open full size ↗'));
+      full.href=item.path;
+      full.target='_blank';
+      full.rel='noopener';
+      row.append(full);
+      fig.querySelector('img').alt=title+' · '+langText(item.caption);
+    }
+    stage.append(row);
+  }
   if(activeProject.pair){
     const swap=el('button','video-jump',activeIndex
       ? tr('Näytä kortti','View still card')
