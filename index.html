@@ -276,17 +276,19 @@ img,video{display:block;width:100%;height:auto}
 @media(max-height:500px){
   .dialog-description{max-height:3.9em;overflow:auto}
 }
+#selected .project-grid{grid-template-columns:repeat(2,minmax(0,1fr));--preview-height:clamp(300px,32vw,475px)}
+@media(max-width:700px){#selected .project-grid{grid-template-columns:1fr;--preview-height:min(80vw,390px)}}
 </style>
 </head>
 <body id="top">
 <a class="skip" href="#main" data-fi="Siirry sisältöön" data-en="Skip to content">Skip to content</a>
-<header class="header"><nav class="wrap nav" aria-label="Main navigation"><a class="wordmark" href="#top">Roman Khalepa</a><div class="navlinks" id="navlinks"><a href="#photo" data-fi="Valokuvaus" data-en="Photography">Photography</a><a href="#design" data-fi="Suunnittelu" data-en="Design">Design</a><a href="#motion" data-fi="Video ja animaatio" data-en="Film & motion">Film &amp; motion</a><a href="#projects" data-fi="Muut projektit" data-en="Other projects">Other projects</a><a href="#about" data-fi="Tietoa minusta" data-en="About">About</a><a href="#contact" data-fi="Yhteystiedot" data-en="Contact">Contact</a></div><button class="mobile-menu" id="menu" aria-controls="navlinks" aria-expanded="false" data-fi="Valikko" data-en="Menu">Menu</button><div class="languages" aria-label="Language"><button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button><button type="button" data-lang="fi" lang="fi" aria-pressed="false">FI</button></div></nav></header>
+<header class="header"><nav class="wrap nav" aria-label="Main navigation"><a class="wordmark" href="#top">Roman Khalepa</a><div class="navlinks" id="navlinks"><a href="#photo" data-fi="Valokuvaus" data-en="Photography">Photography</a><a href="#design" data-fi="Suunnittelu" data-en="Design">Design</a><a href="#small" data-fi="Pienet työt" data-en="Small Projects">Small Projects</a><a href="#motion" data-fi="Video ja animaatio" data-en="Film & motion">Film &amp; motion</a><a href="#projects" data-fi="Muut projektit" data-en="Other projects">Other projects</a><a href="#about" data-fi="Tietoa minusta" data-en="About">About</a><a href="#contact" data-fi="Yhteystiedot" data-en="Contact">Contact</a></div><button class="mobile-menu" id="menu" aria-controls="navlinks" aria-expanded="false" data-fi="Valikko" data-en="Menu">Menu</button><div class="languages" aria-label="Language"><button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button><button type="button" data-lang="fi" lang="fi" aria-pressed="false">FI</button></div></nav></header>
 <main id="main">
 <section class="wrap hero">
   <div>
     <h1>Roman Khalepa</h1>
     <p class="role" data-fi="Monialainen visuaalinen suunnittelija" data-en="Multidisciplinary Visual Designer">Multidisciplinary Visual Designer</p>
-    <p class="intro" data-fi="Graafinen suunnittelu, valokuvaus, video ja animaatio. Visuaalista kerrontaa eri medioissa." data-en="Graphic design, photography, video and animation. Visual storytelling across different media.">Graphic design, photography, video and animation. Visual storytelling across different media.</p>
+    <p class="intro" data-fi="Suunnittelen julkaisuja, julisteita ja liikkuvaa kuvaa. Työni lähtökohtia ovat valokuva, typografia ja niiden välinen rytmi." data-en="I design publications, posters and moving images. My work starts with photography, typography and the rhythm between them.">I design publications, posters and moving images. My work starts with photography, typography and the rhythm between them.</p>
   </div>
   <div class="hero-meta mono">
     <span>Portfolio / 2026</span>
@@ -311,6 +313,75 @@ img,video{display:block;width:100%;height:auto}
    YouTube item: {youtube:"VIDEO_ID",poster:"optional.jpg"}.
    preview is independent of the gallery. Public mode hides incomplete projects; ?draft=1 shows placeholders. */
 const sections = [
+  {
+    "id": "selected",
+    "fi": "Valitut työt",
+    "en": "Selected work",
+    "intro": [
+      "Valokuvajulkaisu ja satiirinen juliste.",
+      "A photo zine and a satirical poster."
+    ],
+    "projects": [
+      {
+        "title": [
+          "Luonto muotoilijana",
+          "Nature as Designer"
+        ],
+        "type": [
+          "Valokuvaus ja taitto · 2026",
+          "Photography & editorial design · 2026"
+        ],
+        "desc": [
+          "Kahdeksansivuisessa pienlehdessä rinnastin oksien, kallion ja lumen muotoja. Vaihtelin kuvien mittakaavaa ja tekstin suuntaa aukeamalta toiselle.",
+          "I paired branches, rock and snow across eight black-and-white pages. Changes in scale and the direction of the type set a different pace for each spread."
+        ],
+        "media": [
+          {
+            "file": "nature-cover.jpg"
+          },
+          {
+            "file": "spread-2-3.webp"
+          },
+          {
+            "file": "spread-4-5.webp"
+          },
+          {
+            "file": "spread-6-7.webp"
+          },
+          {
+            "file": "luonto-muotoilijana-portfolio.pdf"
+          }
+        ],
+        "folder": "assets/photography/nature-as-designer/",
+        "ratio": "1/1",
+        "fit": "contain",
+        "preview": "assets/photography/nature-as-designer/nature-cover-preview.webp"
+      },
+      {
+        "title": [
+          "Ahneus",
+          "Greed"
+        ],
+        "type": [
+          "Julistesuunnittelu",
+          "Poster design"
+        ],
+        "desc": [
+          "Satiirinen juliste, jossa hyödynnetään tarjousmainonnan visuaalista kieltä ja kaksi yhden hinnalla -tarjousta.",
+          "A satirical poster using the visual language of retail promotions and a two-for-one offer."
+        ],
+        "media": [
+          {
+            "file": "greed.jpg"
+          }
+        ],
+        "folder": "assets/graphic-design/greed/",
+        "ratio": "3/4",
+        "fit": "contain",
+        "preview": "assets/graphic-design/greed/greed-preview.webp"
+      }
+    ]
+  },
   {
     "id": "photo",
     "fi": "Valokuvaus",
@@ -374,36 +445,8 @@ const sections = [
         "ratio": "3/2",
         "fit": "contain",
         "size": "wide",
-        "photoGrid": true
-      },
-      {
-        "title": [
-          "Luonto muotoilijana",
-          "Nature as Designer"
-        ],
-        "type": [
-          "Valokuvajulkaisu",
-          "Photo zine"
-        ],
-        "desc": [
-          "Mustavalkoinen kahdeksansivuinen valokuvajulkaisu luonnon muodoista, rytmistä ja kontrastista.",
-          "An eight-page black-and-white photo zine exploring form, rhythm and contrast in nature. Photography and editorial layout."
-        ],
-        "media": [
-          {
-            "file": "nature-cover.jpg"
-          },
-          {
-            "file": "nature-spread.jpg"
-          },
-          {
-            "file": "luonto-muotoilijana-portfolio.pdf"
-          }
-        ],
-        "folder": "assets/photography/nature-as-designer/",
-        "ratio": "1/1",
-        "fit": "contain",
-        "preview": "nature-cover.jpg"
+        "photoGrid": true,
+        "preview": "assets/photography/tuomaan-markkinat/002-preview.webp"
       },
       {
         "title": [
@@ -452,7 +495,8 @@ const sections = [
         ],
         "folder": "assets/photography/autumn-kapyla/",
         "ratio": "3/4",
-        "fit": "contain"
+        "fit": "contain",
+        "preview": "assets/photography/autumn-kapyla/010-preview.webp"
       },
       {
         "title": [
@@ -486,7 +530,8 @@ const sections = [
         ],
         "folder": "assets/photography/stadin-arki/",
         "ratio": "1/1",
-        "fit": "contain"
+        "fit": "contain",
+        "preview": "assets/photography/stadin-arki/IMG_8768.jpg"
       }
     ]
   },
@@ -523,7 +568,7 @@ const sections = [
         "folder": "assets/graphic-design/",
         "ratio": "1/1",
         "fit": "contain",
-        "preview": "cover_punk_khalepa_1.jpg"
+        "preview": "assets/graphic-design/cover_punk_khalepa_1-preview.webp"
       },
       {
         "title": [
@@ -545,7 +590,8 @@ const sections = [
         ],
         "folder": "assets/graphic-design/christmas-card/",
         "ratio": "3/4",
-        "fit": "contain"
+        "fit": "contain",
+        "preview": "assets/graphic-design/christmas-card/joulukortti-40-preview.webp"
       },
       {
         "title": [
@@ -567,79 +613,8 @@ const sections = [
         ],
         "folder": "assets/graphic-design/its-just-an-a/",
         "ratio": "3/4",
-        "fit": "contain"
-      },
-      {
-        "title": [
-          "Ahneus",
-          "Greed"
-        ],
-        "type": [
-          "Julistesuunnittelu",
-          "Poster design"
-        ],
-        "desc": [
-          "Satiirinen juliste, jossa hyödynnetään tarjousmainonnan visuaalista kieltä ja kaksi yhden hinnalla -tarjousta.",
-          "A satirical poster using the visual language of retail promotions and a two-for-one offer."
-        ],
-        "media": [
-          {
-            "file": "greed.jpg"
-          }
-        ],
-        "folder": "assets/graphic-design/greed/",
-        "ratio": "3/4",
-        "fit": "contain"
-      },
-      {
-        "title": [
-          "Joulukortti",
-          "Christmas card"
-        ],
-        "type": [
-          "Kuvitus ja animaatio",
-          "Illustration & animation"
-        ],
-        "desc": [
-          "Kuvitettu joulukortti, jossa numerot 6 ja 7 ovat hahmoja. Projektista on myös animoitu versio.",
-          "An illustrated Christmas card featuring the numbers 6 and 7 as characters, with an animated version."
-        ],
-        "media": [
-          {
-            "file": "card.jpg"
-          },
-          {
-            "file": "animation.gif"
-          }
-        ],
-        "folder": "assets/graphic-design/christmas-67/",
-        "ratio": "3/4",
-        "fit": "contain"
-      },
-      {
-        "title": [
-          "Halloween-kortti",
-          "Halloween card"
-        ],
-        "type": [
-          "Korttisuunnittelu ja animaatio",
-          "Card design & animation"
-        ],
-        "desc": [
-          "Halloween-aiheinen kortti, jossa yhdistyvät kuvankäsittely, typografia ja synkkä värimaailma. Kortista on myös silmukkana toistuva GIF-animaatio.",
-          "A Halloween card combining image editing, typography and a dark palette, with a looping GIF animation."
-        ],
-        "media": [
-          {
-            "file": "card.jpg"
-          },
-          {
-            "file": "animation.gif"
-          }
-        ],
-        "folder": "assets/graphic-design/halloween/",
-        "ratio": "3/4",
-        "fit": "contain"
+        "fit": "contain",
+        "preview": "assets/graphic-design/its-just-an-a/its-just-an-a-preview.webp"
       },
       {
         "title": [
@@ -664,7 +639,8 @@ const sections = [
         ],
         "folder": "assets/graphic-design/cafe-roman/",
         "ratio": "3/4",
-        "fit": "contain"
+        "fit": "contain",
+        "preview": "assets/graphic-design/cafe-roman/cafe-roman-1-preview.webp"
       },
       {
         "title": [
@@ -692,7 +668,8 @@ const sections = [
         ],
         "folder": "assets/graphic-design/team-brochure/",
         "ratio": "3/4",
-        "fit": "contain"
+        "fit": "contain",
+        "preview": "assets/graphic-design/team-brochure/cover-2-preview.webp"
       },
       {
         "title": [
@@ -733,7 +710,74 @@ const sections = [
         "folder": "assets/graphic-design/postipuisto/",
         "ratio": "4/3",
         "fit": "contain",
-        "size": "wide"
+        "size": "wide",
+        "preview": "assets/graphic-design/postipuisto/poster-preview.webp"
+      }
+    ]
+  },
+  {
+    "id": "small",
+    "fi": "Pienet työt",
+    "en": "Small Projects",
+    "intro": [
+      "Kaksi korttia kuvina ja animaatioina sekä pieniä painotuotteita.",
+      "Two cards in print and motion, alongside small print pieces."
+    ],
+    "projects": [
+      {
+        "title": [
+          "Halloween-kortti",
+          "Halloween card"
+        ],
+        "type": [
+          "Korttisuunnittelu ja animaatio · 2026",
+          "Card design & animation · 2026"
+        ],
+        "desc": [
+          "Yhdistin linnun, goottilaisen tekstin ja punaiset roiskeet kortiksi. Viiden sekunnin animaatiossa sama sommitelma herää eloon.",
+          "I combined a black bird, blackletter and splashes of red in a Halloween greeting, then animated the composition as a five-second loop."
+        ],
+        "media": [
+          {
+            "file": "card.jpg"
+          },
+          {
+            "file": "card.mp4",
+            "poster": "card.jpg"
+          }
+        ],
+        "folder": "assets/graphic-design/halloween/",
+        "ratio": "3/4",
+        "fit": "contain",
+        "pair": true,
+        "preview": "assets/graphic-design/halloween/card-preview.webp"
+      },
+      {
+        "title": [
+          "Joulukortti",
+          "Christmas card"
+        ],
+        "type": [
+          "Kuvitus ja animaatio · 2026",
+          "Illustration & animation · 2026"
+        ],
+        "desc": [
+          "Piirsin numeroista 6 ja 7 joulupukin seuralaiset. Sovitin pystysuuntaisen kortin neliömuotoon animaatiota varten.",
+          "I drew the numbers 6 and 7 as characters alongside Santa, then adapted the portrait card for a square animation."
+        ],
+        "media": [
+          {
+            "file": "card.jpg"
+          },
+          {
+            "file": "animation.gif"
+          }
+        ],
+        "folder": "assets/graphic-design/christmas-67/",
+        "ratio": "3/4",
+        "fit": "contain",
+        "pair": true,
+        "preview": "assets/graphic-design/christmas-67/card-preview.webp"
       },
       {
         "title": [
@@ -761,7 +805,8 @@ const sections = [
         ],
         "folder": "assets/graphic-design/selected-works/",
         "ratio": "4/3",
-        "fit": "contain"
+        "fit": "contain",
+        "preview": "assets/graphic-design/selected-works/stickers-preview.webp"
       }
     ]
   },
@@ -796,7 +841,8 @@ const sections = [
         ],
         "folder": "assets/film-motion/hampurilaisravintola/",
         "ratio": "16/9",
-        "fit": "contain"
+        "fit": "contain",
+        "preview": "assets/film-motion/hampurilaisravintola/poster-preview.webp"
       },
       {
         "title": [
@@ -819,7 +865,8 @@ const sections = [
         ],
         "folder": "assets/film-motion/koripallo/",
         "ratio": "16/9",
-        "fit": "contain"
+        "fit": "contain",
+        "preview": "assets/film-motion/koripallo/poster-preview.webp"
       },
       {
         "title": [
@@ -842,7 +889,8 @@ const sections = [
         ],
         "folder": "assets/film-motion/minun-paiva/",
         "ratio": "16/9",
-        "fit": "contain"
+        "fit": "contain",
+        "preview": "assets/film-motion/minun-paiva/poster-preview.webp"
       }
     ]
   }
@@ -858,7 +906,7 @@ const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=
 const isVideo=n=>/\.(mp4|webm|ogg)$/i.test(n||'');const isPDF=n=>/\.pdf$/i.test(n||'');
 const validYoutube=id=>/^[\w-]{11}$/.test(id||'');
 let activeProject=null,activeIndex=0,lastFocus=null,ready=false;
-const assetManifest = new Set(["assets/graphic-design/cover_punk_khalepa_1.jpg", "assets/graphic-design/cover_punk_back_1.jpg", "assets/film-motion/hampurilaisravintola/poster.jpg", "assets/film-motion/koripallo/poster.jpg", "assets/film-motion/minun-paiva/poster.jpg", "assets/graphic-design/cafe-roman/cafe-roman-1.jpg", "assets/graphic-design/cafe-roman/cafe-roman-2.jpg", "assets/graphic-design/christmas-67/animation.gif", "assets/graphic-design/christmas-67/card.jpg", "assets/graphic-design/christmas-card/joulukortti-40.jpg", "assets/graphic-design/greed/greed.jpg", "assets/graphic-design/halloween/animation.gif", "assets/graphic-design/halloween/card.jpg", "assets/graphic-design/its-just-an-a/its-just-an-a.jpg", "assets/graphic-design/postipuisto/IMG_0300.JPG", "assets/graphic-design/postipuisto/IMG_0325.JPG", "assets/graphic-design/postipuisto/IMG_0340.JPG", "assets/graphic-design/postipuisto/IMG_0344.JPG", "assets/graphic-design/postipuisto/IMG_0356.JPG", "assets/graphic-design/postipuisto/IMG_0362.JPG", "assets/graphic-design/postipuisto/poster.jpg", "assets/graphic-design/selected-works/business-card.jpg", "assets/graphic-design/selected-works/sticker-cutlines.jpg", "assets/graphic-design/selected-works/stickers.jpg", "assets/graphic-design/team-brochure/cover-1.jpg", "assets/graphic-design/team-brochure/cover-2.jpg", "assets/graphic-design/team-brochure/page.jpg", "assets/photography/autumn-kapyla/010.jpg", "assets/photography/autumn-kapyla/048.jpg", "assets/photography/autumn-kapyla/058.jpg", "assets/photography/autumn-kapyla/083.jpg", "assets/photography/autumn-kapyla/092.jpg", "assets/photography/autumn-kapyla/094.jpg", "assets/photography/autumn-kapyla/126.jpg", "assets/photography/autumn-kapyla/151.jpg", "assets/photography/autumn-kapyla/178.jpg", "assets/photography/autumn-kapyla/224.jpg", "assets/photography/nature-as-designer/luonto-muotoilijana-portfolio.pdf", "assets/photography/nature-as-designer/nature-cover.jpg", "assets/photography/nature-as-designer/nature-spread.jpg", "assets/photography/stadin-arki/IMG_8768.jpg", "assets/photography/stadin-arki/IMG_8778.jpg", "assets/photography/stadin-arki/IMG_8788.jpg", "assets/photography/stadin-arki/IMG_8795.jpg", "assets/photography/stadin-arki/IMG_8796.jpg", "assets/photography/tuomaan-markkinat/002.jpg", "assets/photography/tuomaan-markkinat/004.jpg", "assets/photography/tuomaan-markkinat/006.jpg", "assets/photography/tuomaan-markkinat/007.jpg", "assets/photography/tuomaan-markkinat/008.jpg", "assets/photography/tuomaan-markkinat/011.jpg", "assets/photography/tuomaan-markkinat/014.jpg", "assets/photography/tuomaan-markkinat/015.jpg", "assets/photography/tuomaan-markkinat/016.jpg", "assets/photography/tuomaan-markkinat/020.jpg"]);
+const assetManifest = new Set(["assets/photography/nature-as-designer/spread-2-3.webp", "assets/photography/nature-as-designer/spread-4-5.webp", "assets/photography/nature-as-designer/spread-6-7.webp", "assets/graphic-design/halloween/card.mp4", "assets/photography/nature-as-designer/nature-cover-preview.webp", "assets/graphic-design/greed/greed-preview.webp", "assets/photography/tuomaan-markkinat/002-preview.webp", "assets/photography/autumn-kapyla/010-preview.webp", "assets/photography/stadin-arki/IMG_8768.jpg", "assets/graphic-design/cover_punk_khalepa_1-preview.webp", "assets/graphic-design/christmas-card/joulukortti-40-preview.webp", "assets/graphic-design/its-just-an-a/its-just-an-a-preview.webp", "assets/graphic-design/cafe-roman/cafe-roman-1-preview.webp", "assets/graphic-design/team-brochure/cover-2-preview.webp", "assets/graphic-design/postipuisto/poster-preview.webp", "assets/graphic-design/halloween/card-preview.webp", "assets/graphic-design/christmas-67/card-preview.webp", "assets/graphic-design/selected-works/stickers-preview.webp", "assets/film-motion/hampurilaisravintola/poster-preview.webp", "assets/film-motion/koripallo/poster-preview.webp", "assets/film-motion/minun-paiva/poster-preview.webp", "assets/graphic-design/cover_punk_khalepa_1.jpg", "assets/graphic-design/cover_punk_back_1.jpg", "assets/film-motion/hampurilaisravintola/poster.jpg", "assets/film-motion/koripallo/poster.jpg", "assets/film-motion/minun-paiva/poster.jpg", "assets/graphic-design/cafe-roman/cafe-roman-1.jpg", "assets/graphic-design/cafe-roman/cafe-roman-2.jpg", "assets/graphic-design/christmas-67/animation.gif", "assets/graphic-design/christmas-67/card.jpg", "assets/graphic-design/christmas-card/joulukortti-40.jpg", "assets/graphic-design/greed/greed.jpg", "assets/graphic-design/halloween/animation.gif", "assets/graphic-design/halloween/card.jpg", "assets/graphic-design/its-just-an-a/its-just-an-a.jpg", "assets/graphic-design/postipuisto/IMG_0300.JPG", "assets/graphic-design/postipuisto/IMG_0325.JPG", "assets/graphic-design/postipuisto/IMG_0340.JPG", "assets/graphic-design/postipuisto/IMG_0344.JPG", "assets/graphic-design/postipuisto/IMG_0356.JPG", "assets/graphic-design/postipuisto/IMG_0362.JPG", "assets/graphic-design/postipuisto/poster.jpg", "assets/graphic-design/selected-works/business-card.jpg", "assets/graphic-design/selected-works/sticker-cutlines.jpg", "assets/graphic-design/selected-works/stickers.jpg", "assets/graphic-design/team-brochure/cover-1.jpg", "assets/graphic-design/team-brochure/cover-2.jpg", "assets/graphic-design/team-brochure/page.jpg", "assets/photography/autumn-kapyla/010.jpg", "assets/photography/autumn-kapyla/048.jpg", "assets/photography/autumn-kapyla/058.jpg", "assets/photography/autumn-kapyla/083.jpg", "assets/photography/autumn-kapyla/092.jpg", "assets/photography/autumn-kapyla/094.jpg", "assets/photography/autumn-kapyla/126.jpg", "assets/photography/autumn-kapyla/151.jpg", "assets/photography/autumn-kapyla/178.jpg", "assets/photography/autumn-kapyla/224.jpg", "assets/photography/nature-as-designer/luonto-muotoilijana-portfolio.pdf", "assets/photography/nature-as-designer/nature-cover.jpg", "assets/photography/nature-as-designer/nature-spread.jpg", "assets/photography/stadin-arki/IMG_8768.jpg", "assets/photography/stadin-arki/IMG_8778.jpg", "assets/photography/stadin-arki/IMG_8788.jpg", "assets/photography/stadin-arki/IMG_8795.jpg", "assets/photography/stadin-arki/IMG_8796.jpg", "assets/photography/tuomaan-markkinat/002.jpg", "assets/photography/tuomaan-markkinat/004.jpg", "assets/photography/tuomaan-markkinat/006.jpg", "assets/photography/tuomaan-markkinat/007.jpg", "assets/photography/tuomaan-markkinat/008.jpg", "assets/photography/tuomaan-markkinat/011.jpg", "assets/photography/tuomaan-markkinat/014.jpg", "assets/photography/tuomaan-markkinat/015.jpg", "assets/photography/tuomaan-markkinat/016.jpg", "assets/photography/tuomaan-markkinat/020.jpg"]);
 async function exists(path){return assetManifest.has(path);}
 async function locate(p,name){if(!name)return null;const full=p.folder+name;if(await exists(full))return full;if(await exists(name))return name;return null;}
 async function resolveProject(p){const [cover,items]=await Promise.all([locate(p,p.preview),Promise.all(p.media.map(async item=>{if(validYoutube(item.youtube)){return {...item,kind:'youtube',posterPath:await locate(p,item.poster)};}const path=await locate(p,item.file);if(!path)return null;const kind=isPDF(item.file)?'pdf':isVideo(item.file)?'video':'image';return {...item,path,kind,posterPath:kind==='video'?await locate(p,item.poster):null};}))]);p.coverPath=cover;p.available=items.filter(Boolean);}
@@ -896,6 +944,11 @@ function galleryItem(){
   }else if(item.kind==='video'){
     const video=el('video');
     video.controls=true;
+    if(activeProject.pair){
+      video.muted=true;
+      video.loop=true;
+      video.autoplay=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+    }
     video.playsInline=true;
     video.preload='metadata';
     if(item.posterPath)video.poster=item.posterPath;
@@ -926,6 +979,15 @@ function galleryItem(){
     fig.append(panel);
   }
   stage.append(fig);
+  if(activeProject.pair){
+    const swap=el('button','video-jump',activeIndex
+      ? tr('Näytä kortti','View still card')
+      : tr('Katso animaatio ▶','View animation ▶'));
+    swap.type='button';
+    swap.onclick=()=>step(activeIndex?-1:1);
+    stage.append(swap);
+    if(jumpFocused)nextFocus=swap;
+  }
   if(activeProject.photoGrid){
     const thumbs=el('div','photo-thumbs');
     let activeThumb;
@@ -988,7 +1050,7 @@ function render(){renderContacts();document.querySelectorAll('[data-fi][data-en]
       preview.setAttribute('aria-label',tr('Avaa projekti: ','Open project: ')+title);
       const cover=project.coverPath||(first?.kind==='image'?first.path:first?.posterPath);
       if(cover){
-        const img=mediaImage(cover,'');
+        const img=mediaImage(cover,'',section.id!=='selected');
         if(project.ratio)img.style.setProperty('--preview-ratio',project.ratio);
         preview.append(img);
         img.addEventListener('error',()=>img.replaceWith(el('span','preview-fallback',tr('Kuvaa ei voitu ladata.','Unable to load image.'))),{once:true});
