@@ -367,6 +367,15 @@ img,video{display:block;width:100%;height:auto}
  .index-entry .mono{font-size:.68rem}
 }
 @media(max-width:420px){#browse::before{display:none}.nav{gap:6px}.wordmark{font-size:.86rem}}
+#herecats .project-grid{display:block}
+#herecats .project{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);grid-template-rows:auto auto 1fr auto;gap:8px clamp(28px,4vw,70px);align-items:start}
+#herecats .preview{grid-row:1/5;aspect-ratio:16/9;height:auto;max-height:none;background:#24211e}
+#herecats .preview img{aspect-ratio:16/9;height:auto;max-height:none;object-fit:contain}
+#herecats .project-type{margin:0}
+#herecats .project-title{font-size:clamp(2rem,4vw,4rem);line-height:1.04}
+#herecats .project-desc{max-width:48ch;margin:0}
+#herecats .case-link{display:inline-block;justify-self:start;margin:15px 0 0}
+@media(max-width:700px){#herecats .project{display:block}#herecats .preview{margin-bottom:20px}#herecats .project-title{margin:8px 0}#herecats .project-desc{margin-top:12px}}
 </style>
 </head>
 <body id="top">
@@ -893,6 +902,76 @@ const sections = [
     "dark": true
   },
   {
+    "id": "herecats",
+    "fi": "Itsenäinen mediaprojekti",
+    "en": "Independent media project",
+    "intro": [
+      "Arkisto · uudistuu 2026",
+      "Archive · revisited in 2026"
+    ],
+    "projects": [
+      {
+        "title": [
+          "HERECATS",
+          "HERECATS"
+        ],
+        "type": [
+          "Arkisto · Videotuotanto ja digitaalinen julkaiseminen",
+          "Archive · Video production & digital publishing"
+        ],
+        "desc": [
+          "HERECATS on itsenäinen mediaprojektini, joka dokumentoi kissojen arkea. Kuvasin ja leikkasin videot sekä valmistelin kanavan visuaalista sisältöä. Vuonna 2026 palasin arkistoon uudistamaan sen esitystapaa, metatietoja ja videoiden lopetusruutuja.",
+          "HERECATS is my independent media project documenting the everyday lives of cats. I filmed and edited the videos and prepared the channel’s visual content. In 2026 I returned to the archive, refreshing its presentation, metadata and end screens."
+        ],
+        "folder": "assets/archive/herecats/",
+        "ratio": "16/9",
+        "fit": "contain",
+        "preview": "milk.webp",
+        "url": "https://www.youtube.com/@Herecats",
+        "media": [
+          {
+            "file": "banner.webp",
+            "caption": [
+              "Kanavan nykyinen banneri",
+              "Current channel banner"
+            ]
+          },
+          {
+            "file": "avatar.webp",
+            "caption": [
+              "Kanavan tunnus",
+              "Channel mark"
+            ]
+          },
+          {
+            "file": "milk.webp",
+            "caption": [
+              "Videon pikkukuva · Cats Share a Bowl of Milk in the Yard",
+              "Video thumbnail · Cats Share a Bowl of Milk in the Yard"
+            ],
+            "link": "https://www.youtube.com/watch?v=6neXCK9hSGY"
+          },
+          {
+            "file": "moth.webp",
+            "caption": [
+              "Videon pikkukuva · Zhorik the Cat Watches a Moth",
+              "Video thumbnail · Zhorik the Cat Watches a Moth"
+            ],
+            "link": "https://www.youtube.com/watch?v=LjoWXOwdpF8"
+          },
+          {
+            "file": "rural.webp",
+            "caption": [
+              "Videon pikkukuva · Rural Cats #4",
+              "Video thumbnail · Rural Cats #4"
+            ],
+            "link": "https://www.youtube.com/watch?v=9pXOes6LniE"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "photo",
     "fi": "Valokuvaus",
     "en": "Photography",
@@ -1031,7 +1110,7 @@ const el=(tag,cls,txt)=>{const n=document.createElement(tag);if(cls)n.className=
 const isVideo=n=>/\.(mp4|webm|ogg)$/i.test(n||'');const isPDF=n=>/\.pdf$/i.test(n||'');
 const validYoutube=id=>/^[\w-]{11}$/.test(id||'');
 let activeProject=null,activeIndex=0,lastFocus=null,ready=false;
-const assetManifest = new Set(["assets/film-motion/selected/jyvaskyla.webp", "assets/film-motion/selected/jyvaskyla.mp4", "assets/film-motion/selected/highland-fox.webp", "assets/film-motion/selected/highland-fox.mp4", "assets/archive/builder/box.webp", "assets/archive/builder/disc.webp", "assets/archive/builder/film-frame-120.jpg", "assets/archive/builder/film-frame-40.jpg", "assets/archive/builder/film-frame-60.jpg", "assets/archive/builder/preview.webp", "assets/archive/dance/concert.webp", "assets/archive/dance/dance_banner.webp", "assets/archive/dance/nat_diploma.webp", "assets/archive/dance/nat_poster.webp", "assets/archive/dance/preview.webp", "assets/archive/dance/rozmai_certificate.webp", "assets/archive/dance/rozmai_invite.webp", "assets/archive/dance/rozmai_logo.webp", "assets/archive/henoh/1-4.webp", "assets/archive/henoh/1-56.webp", "assets/archive/henoh/1-58.webp", "assets/archive/henoh/colophon.webp", "assets/archive/henoh/preview.webp", "assets/archive/vremya/2-1.webp", "assets/archive/vremya/2-8.webp", "assets/archive/vremya/3-10.webp", "assets/archive/vremya/issue31.webp", "assets/archive/vremya/preview.webp", "assets/graphic-design/christmas-67/animation.gif", "assets/graphic-design/christmas-67/stadin-card-preview.webp", "assets/graphic-design/christmas-67/stadin-card.jpg", "assets/graphic-design/christmas-card/stadin-joulukortti-40-preview.webp", "assets/graphic-design/christmas-card/stadin-joulukortti-40.jpg", "assets/graphic-design/greed/stadin-greed-preview.webp", "assets/graphic-design/greed/stadin-greed.jpg", "assets/graphic-design/halloween/card.mp4", "assets/graphic-design/halloween/stadin-card-preview.webp", "assets/graphic-design/halloween/stadin-card.jpg", "assets/graphic-design/team-brochure/cover-1.jpg", "assets/graphic-design/team-brochure/cover-2-preview.webp", "assets/graphic-design/team-brochure/cover-2.jpg", "assets/graphic-design/team-brochure/page.jpg", "assets/photography/nature-as-designer/spread-preview.webp", "assets/photography/nature-as-designer/page-1.webp", "assets/photography/nature-as-designer/page-2.webp", "assets/photography/nature-as-designer/page-3.webp", "assets/photography/nature-as-designer/page-4.webp", "assets/photography/nature-as-designer/page-5.webp", "assets/photography/nature-as-designer/page-6.webp", "assets/photography/nature-as-designer/page-7.webp", "assets/photography/nature-as-designer/page-8.webp", "assets/photography/nature-as-designer/spread-2-3.webp", "assets/photography/nature-as-designer/spread-4-5.webp", "assets/photography/nature-as-designer/spread-6-7.webp", "assets/photography/tuomaan-markkinat/004.jpg", "assets/photography/tuomaan-markkinat/7854.webp", "assets/photography/tuomaan-markkinat/7969.webp", "assets/photography/tuomaan-markkinat/7993.webp", "assets/photography/tuomaan-markkinat/vendor.webp"]);
+const assetManifest = new Set(["assets/film-motion/selected/jyvaskyla.webp","assets/film-motion/selected/jyvaskyla.mp4","assets/film-motion/selected/highland-fox.webp","assets/film-motion/selected/highland-fox.mp4","assets/archive/builder/box.webp","assets/archive/builder/disc.webp","assets/archive/builder/film-frame-120.jpg","assets/archive/builder/film-frame-40.jpg","assets/archive/builder/film-frame-60.jpg","assets/archive/builder/preview.webp","assets/archive/dance/concert.webp","assets/archive/dance/dance_banner.webp","assets/archive/dance/nat_diploma.webp","assets/archive/dance/nat_poster.webp","assets/archive/dance/preview.webp","assets/archive/dance/rozmai_certificate.webp","assets/archive/dance/rozmai_invite.webp","assets/archive/dance/rozmai_logo.webp","assets/archive/henoh/1-4.webp","assets/archive/henoh/1-56.webp","assets/archive/henoh/1-58.webp","assets/archive/henoh/colophon.webp","assets/archive/henoh/preview.webp","assets/archive/vremya/2-1.webp","assets/archive/vremya/2-8.webp","assets/archive/vremya/3-10.webp","assets/archive/vremya/issue31.webp","assets/archive/vremya/preview.webp","assets/graphic-design/christmas-67/animation.gif","assets/graphic-design/christmas-67/stadin-card-preview.webp","assets/graphic-design/christmas-67/stadin-card.jpg","assets/graphic-design/christmas-card/stadin-joulukortti-40-preview.webp","assets/graphic-design/christmas-card/stadin-joulukortti-40.jpg","assets/graphic-design/greed/stadin-greed-preview.webp","assets/graphic-design/greed/stadin-greed.jpg","assets/graphic-design/halloween/card.mp4","assets/graphic-design/halloween/stadin-card-preview.webp","assets/graphic-design/halloween/stadin-card.jpg","assets/graphic-design/team-brochure/cover-1.jpg","assets/graphic-design/team-brochure/cover-2-preview.webp","assets/graphic-design/team-brochure/cover-2.jpg","assets/graphic-design/team-brochure/page.jpg","assets/photography/nature-as-designer/spread-preview.webp","assets/photography/nature-as-designer/page-1.webp","assets/photography/nature-as-designer/page-2.webp","assets/photography/nature-as-designer/page-3.webp","assets/photography/nature-as-designer/page-4.webp","assets/photography/nature-as-designer/page-5.webp","assets/photography/nature-as-designer/page-6.webp","assets/photography/nature-as-designer/page-7.webp","assets/photography/nature-as-designer/page-8.webp","assets/photography/nature-as-designer/spread-2-3.webp","assets/photography/nature-as-designer/spread-4-5.webp","assets/photography/nature-as-designer/spread-6-7.webp","assets/photography/tuomaan-markkinat/004.jpg","assets/photography/tuomaan-markkinat/7854.webp","assets/photography/tuomaan-markkinat/7969.webp","assets/photography/tuomaan-markkinat/7993.webp","assets/photography/tuomaan-markkinat/vendor.webp","assets/archive/herecats/banner.webp","assets/archive/herecats/avatar.webp","assets/archive/herecats/milk.webp","assets/archive/herecats/moth.webp","assets/archive/herecats/rural.webp"]);
 async function exists(path){return assetManifest.has(path);}
 async function locate(p,name){if(!name)return null;const full=p.folder+name;if(await exists(full))return full;if(await exists(name))return name;return null;}
 async function resolveProject(p){const [cover,items]=await Promise.all([locate(p,p.preview),Promise.all(p.media.map(async item=>{if(validYoutube(item.youtube)){return {...item,kind:'youtube',posterPath:await locate(p,item.poster)};}const path=await locate(p,item.file);if(!path)return null;const kind=isPDF(item.file)?'pdf':isVideo(item.file)?'video':'image';return {...item,path,kind,posterPath:kind==='video'?await locate(p,item.poster):null};}))]);p.coverPath=cover;p.available=items.filter(Boolean);}
@@ -1119,6 +1198,8 @@ function galleryItem(){
       row.append(full);
       fig.querySelector('img').alt=item.caption?title+' · '+langText(item.caption):title;
     }
+    if(item.link){const watch=el('a','',tr('Katso YouTubessa ↗','Watch on YouTube ↗'));watch.href=item.link;watch.target='_blank';watch.rel='noopener noreferrer';row.append(watch);}
+    if(activeProject.url){const channel=el('a','',tr('Katso kanava ↗','View channel ↗'));channel.href=activeProject.url;channel.target='_blank';channel.rel='noopener noreferrer';row.append(channel);}
     stage.append(row);
   }
   if(activeProject.pair){
@@ -1224,6 +1305,7 @@ function render(){renderContacts();document.querySelectorAll('[data-fi][data-en]
         heading.textContent=title;
       }
       article.append(preview,el('p','project-type',langText(project.type)),heading,el('p','project-desc',langText(project.desc)));
+      if(project.url){const link=el('a','external-link case-link',tr('Katso kanava ↗','View channel ↗'));link.href=project.url;link.target='_blank';link.rel='noopener noreferrer';article.append(link);}
       grid.append(article);
     });
     wrap.append(head,grid);
@@ -1271,3 +1353,4 @@ gallery.addEventListener('close',()=>setExpanded(false));
 </script>
 </body>
 </html>
+
